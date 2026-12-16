@@ -1,51 +1,62 @@
-# Configuration locale et secrets
+# Seul le projet applicatif est publie a la racine
+/*
+!/.gitignore
+!/.dockerignore
+!/.gitattributes
+!/.env.example
+!/README.md
+!/Lancer_SIIP.cmd
+!/compose.yaml
+!/frontend/
+!/backend/
+!/ai-service/
+!/simulation-service/
+!/infrastructure/
+
+# Infrastructure necessaire au demarrage Docker
+/infrastructure/*
+!/infrastructure/docker/
+!/infrastructure/bootstrap/
+!/infrastructure/database/
+!/infrastructure/start-docker.ps1
+!/infrastructure/backup-docker.ps1
+/infrastructure/database/*
+!/infrastructure/database/migrations/
+
+# Secrets, donnees privees et dependances locales
 .env
 .env.*
-!.env.example
-!.env.*.example
+!/.env.example
 *.pem
 *.key
 *.p12
 *.pfx
 .aws/
-
-# Dépendances et compilations
+.local/
 node_modules/
 .venv/
+.wheels/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 dist/
-coverage/
 target/
+coverage/
 .gradle/
-
-# Fichiers locaux
-.DS_Store
-Thumbs.db
 *.log
-~$*
-/docs/architecture/environment.local.json
-/infrastructure/database/.local/
-/infrastructure/mosquitto/.local/
-/.project/
-.local/
-/outputs/
-/AGENTS.md
 *.dump
 *.bak
+.DS_Store
+Thumbs.db
+~$*
 
-# Les exclusions des datasets IA sont définies dans ai-service/.gitignore.
-
-/docs/data/EXECUTION_BASE.json
-/docs/data/VALIDATION*.json
-
-# Livrables et archives de travail conservés uniquement sur le poste
+# Documents, archives et resultats de travail
 *.docx
 *.zip
 *.ipynb
-/docs/rapport/
-/docs/data/history/
+.gitkeep
+**/README.md
+!/README.md
 /ai-service/anomaly/reports/
 /ai-service/classification/reports/
 /ai-service/anomaly/artifacts/*
@@ -55,12 +66,3 @@ Thumbs.db
 /simulation-service/examples/
 /simulation-service/reports/
 /frontend/tests/verify-*.cjs
-
-# Le démarrage publié utilise Docker ; les anciens outils locaux restent privés
-/scripts/*
-!/scripts/start-docker.ps1
-!/scripts/backup-docker.ps1
-/infrastructure/database/check_monitor_stream_load.py
-/infrastructure/database/status.py
-/infrastructure/mosquitto/check_*
-/infrastructure/mosquitto/verify_quality_snapshot.py

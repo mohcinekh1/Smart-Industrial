@@ -1,6 +1,6 @@
 # PostgreSQL / TimescaleDB
 
-Le lancement recommandé pour le jury utilise le [Compose racine](../../compose.yaml) : base interne `siip`, volume persistant, migrations et jeu de démonstration installés automatiquement par `initialize`.
+Le lancement utilise le [Compose racine](../../compose.yaml) : base interne `siip`, volume persistant, migrations et jeu de démonstration installés automatiquement par `initialize`.
 
 Les neuf fichiers `migrations/V001__*.sql` à `V009__*.sql` définissent les 22 tables métier, les contraintes, les catalogues, l’admission des mesures, les identifiants hachés, l’historique IA, les alertes, les interventions et l’administration des comptes. Les [dictionnaires](../../docs/data/) décrivent le schéma. Le bootstrap Docker se trouve dans `../bootstrap/` et vérifie les empreintes des données initiales.
 

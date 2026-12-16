@@ -15,4 +15,4 @@ Le [Compose racine](../compose.yaml) construit le frontend puis sert les fichier
 
 Pour le développement hors Docker, utiliser la version Node définie dans `package.json`, exécuter `npm ci` puis `npm run build`. Le proxy Vite local vise le backend 8082 par défaut, configurable par `SIIP_BACKEND_PORT`. L’entrée historique 5173 redirige les navigations vers l’application compilée 5174 sur le poste de développement.
 
-Voir le [README principal](../README.md) pour le lancement recommandé et les comptes du jury. Les observations historiques, les résultats expérimentaux et les géométries illustratives restent explicitement identifiés.
+Voir le [README principal](../README.md) pour le lancement et les comptes de première connexion. Les observations historiques, les résultats expérimentaux et les géométries illustratives restent explicitement identifiés.

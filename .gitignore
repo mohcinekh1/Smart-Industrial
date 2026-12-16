@@ -39,3 +39,28 @@ Thumbs.db
 
 /docs/data/EXECUTION_BASE.json
 /docs/data/VALIDATION*.json
+
+# Livrables et archives de travail conservés uniquement sur le poste
+*.docx
+*.zip
+*.ipynb
+/docs/rapport/
+/docs/data/history/
+/ai-service/anomaly/reports/
+/ai-service/classification/reports/
+/ai-service/anomaly/artifacts/*
+!/ai-service/anomaly/artifacts/v2/
+/ai-service/classification/artifacts/holdout_predictions.csv
+/simulation-service/results/
+/simulation-service/examples/
+/simulation-service/reports/
+/frontend/tests/verify-*.cjs
+
+# Le démarrage publié utilise Docker ; les anciens outils locaux restent privés
+/scripts/*
+!/scripts/start-docker.ps1
+!/scripts/backup-docker.ps1
+/infrastructure/database/check_monitor_stream_load.py
+/infrastructure/database/status.py
+/infrastructure/mosquitto/check_*
+/infrastructure/mosquitto/verify_quality_snapshot.py

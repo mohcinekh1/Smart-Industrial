@@ -25,3 +25,7 @@ ai-service/classification/data/raw
 ai-service/anomaly/reports
 ai-service/classification/reports
 simulation-service/results
+ai-service/anomaly/artifacts/*
+!ai-service/anomaly/artifacts/v2
+ai-service/classification/artifacts/holdout_predictions.csv
+**/*.ipynb

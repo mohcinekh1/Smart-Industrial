@@ -1,0 +1,5 @@
+.workspace-notice{padding:9px 30px;gap:10px;min-height:42px}
+.workspace-notice>svg{width:17px;height:17px;flex-shrink:0}
+.workspace-notice p{display:flex;align-items:center;flex-wrap:wrap;column-gap:12px;row-gap:3px;line-height:1.5}
+.workspace-notice p strong{display:inline;font-size:13px}
+.workspace-notice p span{display:inline;font-size:12px}

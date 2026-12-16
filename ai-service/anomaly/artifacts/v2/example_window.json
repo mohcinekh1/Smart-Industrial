@@ -1,0 +1,58 @@
+{
+  "system_id": 2107,
+  "units": {
+    "ac_power_kw": "kW",
+    "poa_irradiance_w_m2": "W/m2",
+    "ambient_temperature_c": "degC"
+  },
+  "observations": [
+    {
+      "dataset_id": "pvdaq-2107-meter-2024-v1",
+      "system_id": "2107",
+      "interval_start_utc": "2024-09-01T15:00:00+00:00",
+      "interval_start_local": "2024-09-01T08:00:00-07:00",
+      "ac_power_kw": "135.68",
+      "poa_irradiance_w_m2": "145.733333",
+      "ambient_temperature_c": "20.222222",
+      "poa_samples": "3",
+      "missing_fields": "",
+      "measurement_complete": "1"
+    },
+    {
+      "dataset_id": "pvdaq-2107-meter-2024-v1",
+      "system_id": "2107",
+      "interval_start_utc": "2024-09-01T15:15:00+00:00",
+      "interval_start_local": "2024-09-01T08:15:00-07:00",
+      "ac_power_kw": "177.28",
+      "poa_irradiance_w_m2": "187.6",
+      "ambient_temperature_c": "20.222222",
+      "poa_samples": "3",
+      "missing_fields": "",
+      "measurement_complete": "1"
+    },
+    {
+      "dataset_id": "pvdaq-2107-meter-2024-v1",
+      "system_id": "2107",
+      "interval_start_utc": "2024-09-01T15:30:00+00:00",
+      "interval_start_local": "2024-09-01T08:30:00-07:00",
+      "ac_power_kw": "220.16",
+      "poa_irradiance_w_m2": "158.0",
+      "ambient_temperature_c": "20.222222",
+      "poa_samples": "3",
+      "missing_fields": "",
+      "measurement_complete": "1"
+    },
+    {
+      "dataset_id": "pvdaq-2107-meter-2024-v1",
+      "system_id": "2107",
+      "interval_start_utc": "2024-09-01T15:45:00+00:00",
+      "interval_start_local": "2024-09-01T08:45:00-07:00",
+      "ac_power_kw": "263.68",
+      "poa_irradiance_w_m2": "256.633333",
+      "ambient_temperature_c": "20.222222",
+      "poa_samples": "3",
+      "missing_fields": "",
+      "measurement_complete": "1"
+    }
+  ]
+}

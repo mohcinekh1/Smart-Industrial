@@ -1,0 +1,30 @@
+.maintenance-banner { margin-bottom: 24px; }
+.maintenance-layout { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(290px, .8fr); align-items: start; gap: 20px; }
+.maintenance-aside { display: grid; gap: 20px; min-width: 0; }
+.maintenance-panel-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 22px 24px; border-bottom: 1px solid #eaf0f6; }
+.maintenance-panel-heading p, .maintenance-info > p { margin-top: 7px; color: #667b95; font-size: 14px; line-height: 1.6; }
+.maintenance-empty { min-height: 315px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 38px 24px; text-align: center; }
+.maintenance-empty-icon, .maintenance-info-icon { display: grid; place-items: center; flex: 0 0 auto; width: 64px; height: 64px; border-radius: 18px; color: #416ce1; background: #edf3ff; }
+.maintenance-empty h3 { margin-top: 17px; font-size: 17px; font-weight: 650; color: #203753; }
+.maintenance-empty p { max-width: 53ch; margin: 10px 0 14px; color: #667d98; font-size: 14px; line-height: 1.7; }
+.maintenance-empty .text-button { font-size: 13px; }
+.maintenance-info, .maintenance-limit { padding: 23px; }
+.maintenance-info-icon { width: 43px; height: 43px; border-radius: 10px; }
+.maintenance-info h2 { margin-top: 16px; }
+.maintenance-info ul { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid #eaf0f6; }
+.maintenance-info li { display: flex; align-items: flex-start; gap: 12px; padding: 14px 0; border-bottom: 1px solid #eef2f7; }
+.maintenance-info li:last-child { padding-bottom: 0; border-bottom: 0; }
+.maintenance-info li svg { flex: 0 0 auto; margin-top: 2px; color: #6682b1; }
+.maintenance-info li strong, .maintenance-info li small { display: block; }
+.maintenance-info li strong { color: #294360; font-size: 13px; font-weight: 600; }
+.maintenance-info li small { margin-top: 5px; color: #6c819b; font-size: 13px; line-height: 1.55; }
+.maintenance-limit > div { display: flex; gap: 9px; align-items: center; }
+.maintenance-limit svg { color: #6882a8; }
+.maintenance-limit p { margin-top: 10px; color: #647b96; font-size: 14px; line-height: 1.7; }
+@media (max-width: 1050px) { .maintenance-layout { grid-template-columns: 1fr; } .maintenance-aside { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .maintenance-panel-heading { padding: 18px 16px; }
+  .maintenance-empty { min-height: 260px; padding: 28px 20px; }
+  .maintenance-aside { grid-template-columns: 1fr; }
+  .maintenance-info, .maintenance-limit { padding: 19px; }
+}

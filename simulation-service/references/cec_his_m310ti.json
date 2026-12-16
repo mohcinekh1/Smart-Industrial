@@ -1,0 +1,22 @@
+{
+  "source_url": "https://raw.githubusercontent.com/NatLabRockies/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+  "retrieved_on": "2026-12-16",
+  "source_sha256": "a28cf8956a839ed98bb941809b439e4907f5b4c237bd9299bc123fb502c29aff",
+  "record": {
+    "Name": "HYUNDAI ENERGY SOLUTIONS CO LTD HiS-M310TI",
+    "Manufacturer": "HYUNDAI ENERGY SOLUTIONS CO LTD",
+    "Technology": "Multi-c-Si",
+    "STC": "310",
+    "PTC": "279.6",
+    "A_c": "1.9561",
+    "N_s": "60",
+    "I_mp_ref": "8.6",
+    "V_mp_ref": "36",
+    "T_NOCT": "46.49",
+    "gamma_pmp": "-0.440233673",
+    "Version": "2026.7.3",
+    "Date": "6/23/2026"
+  },
+  "identity_status": "MODEL_NAME_MATCH_WITH_UNRESOLVED_TECHNOLOGY_CONFLICT",
+  "limitation": "PVDAQ indique mono-Si ; cette ligne CEC indique Multi-c-Si. Parametres candidats, sans confirmation de la revision des modules installes en 2017."
+}

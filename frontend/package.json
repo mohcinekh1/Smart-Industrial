@@ -1,0 +1,38 @@
+{
+  "name": "siip-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.7.0 <27"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 5173 --strictPort",
+    "test": "node --test tests/dashboard.test.ts tests/installations.test.ts tests/session.test.ts tests/equipment-api.test.ts tests/pvdaq-connected.test.ts tests/monitoring.test.ts tests/monitor-stream.test.ts tests/diagnostics.test.ts tests/solar-models.test.ts tests/analysis-history.test.ts tests/workflow.test.ts tests/accounts.test.ts tests/supervision-report.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.3.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@types/three": "0.187.0",
+    "lucide-react": "1.86.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.3",
+    "recharts": "3.11.3",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}

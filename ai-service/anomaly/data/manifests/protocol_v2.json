@@ -1,0 +1,31 @@
+{
+  "protocol_id": "pvdaq2107-anomaly-v2-development-only",
+  "dataset_id": "pvdaq-2107-meter-2024-v1",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "reference_candidates": ["irradiance_proportional", "weather_median", "weather_calendar_median"],
+  "selection_metric": "pooled_positive_power_MAE_on_expanding_train_folds",
+  "folds": [
+    {"train_end": "2024-03-01", "validation_end": "2024-05-01"},
+    {"train_end": "2024-05-01", "validation_end": "2024-07-01"},
+    {"train_end": "2024-07-01", "validation_end": "2024-08-01"}
+  ],
+  "reference_fit_end_exclusive": "2024-08-01",
+  "threshold_fit_start": "2024-08-01",
+  "threshold_fit_end_exclusive": "2024-09-01",
+  "validation_start": "2024-09-01",
+  "validation_end_exclusive": "2024-10-01",
+  "calendar_clock": "fixed_UTC_minus_8_not_true_solar_time",
+  "detector_trees": 200,
+  "random_seed": 2107,
+  "normal_proxy_tail_quantile": 0.025,
+  "score_quantile": 0.99,
+  "window_intervals": 4,
+  "interval_minutes": 15,
+  "minimum_irradiance_w_m2": 100,
+  "out_of_domain_policy": "abstain_outside_training_weather_min_max",
+  "baseline_detector": "mean_positive_deficit_matched_to_august_review_count",
+  "no_incident_labels": true,
+  "final_independent_test": "not_available_not_executed",
+  "previously_consulted_october_2024": "excluded_from_this_run",
+  "promotion_policy": "offline_candidate_only_requires_independent_validation"
+}

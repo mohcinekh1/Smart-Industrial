@@ -1,0 +1,53 @@
+.connected-banner { display: flex; align-items: flex-start; gap: 12px; margin: 22px 0; padding: 16px 18px; border: 1px solid #d8e5fa; border-radius: 10px; color: #315582; background: #eff5ff; }
+.connected-banner p { flex: 1; font-size: 14px; line-height: 1.6; }
+.connected-banner a, .connected-state a { color: #3157ba; font-size: 14px; font-weight: 650; }
+.connected-list { padding: 22px; }
+.connected-list > p { margin-top: 8px; color: #667b95; font-size: 14px; }
+.connected-state { padding: 22px; color: #526b8b; line-height: 1.6; }
+.connected-state .session-entry { margin-top: 12px; }
+.connected-row { border-top: 1px solid #e7edf5; margin-top: 16px; padding-top: 12px; }
+.connected-row-button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 0; background: transparent; padding: 10px 0; color: #294360; }
+.connected-row-button > span:nth-child(2) { flex: 1; min-width: 0; }
+.connected-row-button strong, .connected-row-button small { display: block; }
+.connected-row-button small { margin-top: 5px; color: #667b95; font-size: 13px; }
+.connected-row-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 9px; color: #315cee; background: #edf3ff; }
+.connected-action { color: #3157ba; font-size: 13px; font-weight: 600; }
+.connected-sensors { margin: 8px 0 0 54px; padding: 16px; border-radius: 8px; background: #f6f8fc; color: #526b8b; font-size: 14px; line-height: 1.6; }
+.connected-sensors h3 { color: #294360; font-size: 14px; }
+.connected-sensors ul { list-style: none; padding: 0; margin: 10px 0; }
+.connected-sensors li { padding: 7px 0; }
+.connected-sensors li strong, .connected-sensors li span { display: block; }
+.connected-sensors li span { color: #667b95; font-size: 13px; }
+.connected-readings { margin-top: 16px; padding: 16px; border: 1px solid #dfe8f3; border-radius: 8px; background: #fff; }
+.connected-readings h4 { margin: 0 0 10px; color: #294360; font-size: 14px; }
+.connected-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.connected-form label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.connected-form input, .connected-form select { width: 100%; min-width: 0; padding: 9px; border: 1px solid #cbd9e9; border-radius: 7px; background: white; }
+.connected-form button { align-self: end; padding: 10px; border: 0; border-radius: 7px; background: #315cee; color: white; font-weight: 600; }
+.connected-form button:disabled { opacity: .55; }
+.connected-table-wrap { overflow-x: auto; margin-top: 14px; }
+.connected-table-wrap table { border-collapse: collapse; width: 100%; min-width: 600px; font-size: 13px; }
+.connected-table-wrap th, .connected-table-wrap td { padding: 9px; border-bottom: 1px solid #e7edf5; text-align: left; white-space: nowrap; }
+.connected-note, .connected-footnote { margin-top: 14px; color: #667b95; font-size: 13px; line-height: 1.6; }
+.connected-pagination { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; color: #667b95; font-size: 13px; }
+.connected-pagination button { padding: 7px 9px; border: 1px solid #d6e1ef; border-radius: 6px; background: white; color: #3157ba; }
+.connected-pagination button:disabled { color: #9aa8b9; }
+.sensor-monitor { margin-top: 18px; padding: 18px; border: 1px solid #d8e5f3; border-radius: 10px; background: #f9fbff; }
+.sensor-monitor-heading, .sensor-monitor-heading > div { display: flex; align-items: center; gap: 9px; }
+.sensor-monitor-heading { justify-content: space-between; flex-wrap: wrap; }
+.sensor-monitor-heading h5 { margin: 0; color: #193654; font-size: 15px; }
+.sensor-monitor-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: #315cee; background: #e9f0ff; }
+.sensor-monitor-state { border-radius: 20px; padding: 3px 10px; color: #8b5d0e; background: #fff3d8; font-size: 12px; font-weight: 650; }
+.sensor-monitor-state.is-connected { color: #176242; background: #e1f6eb; }
+.sensor-monitor-origin { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-top: 14px; color: #315582; font-size: 13px; }
+.sensor-monitor-origin span { color: #637b98; overflow-wrap: anywhere; }
+.sensor-monitor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.sensor-monitor-grid > div { min-width: 0; padding: 10px; border-radius: 7px; background: white; }
+.sensor-monitor-grid span, .sensor-monitor-grid strong { display: block; overflow-wrap: anywhere; }
+.sensor-monitor-grid span { color: #607996; font-size: 12px; }
+.sensor-monitor-grid strong { margin-top: 4px; color: #243f60; font-size: 14px; }
+.sensor-monitor-note, .sensor-monitor-empty, .sensor-monitor-warning { margin-top: 12px; color: #526b8b; font-size: 13px; line-height: 1.5; }
+.sensor-monitor-note svg { vertical-align: -2px; margin-right: 5px; }
+.sensor-monitor-warning { padding: 10px; border-radius: 7px; background: #fff7e8; color: #76531a; }
+@media (max-width: 450px) { .sensor-monitor-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .connected-list { padding: 18px 16px; } .connected-sensors { margin-left: 0; } .connected-row-button { flex-wrap: wrap; } .connected-action { margin-left: 54px; } .connected-form { grid-template-columns: 1fr; } }

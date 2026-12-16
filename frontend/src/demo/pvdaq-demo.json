@@ -1,0 +1,2029 @@
+{
+  "schemaVersion": 1,
+  "sourceKind": "DEMO",
+  "generationMethod": "DEMO_FIXTURE",
+  "originKind": "PUBLIC_DATASET",
+  "sourceDataset": "PVDAQ 2107",
+  "sourceSha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "sourceReference": "https://data.openei.org/submissions/4568",
+  "siteTimeZone": "America/Los_Angeles",
+  "intervalMinutes": 15,
+  "observations": [
+    {
+      "timestampUtc": "2024-10-20T07:00:00+00:00",
+      "timestampLocal": "2024-10-20T00:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T07:15:00+00:00",
+      "timestampLocal": "2024-10-20T00:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 7.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T07:30:00+00:00",
+      "timestampLocal": "2024-10-20T00:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T07:45:00+00:00",
+      "timestampLocal": "2024-10-20T00:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T08:00:00+00:00",
+      "timestampLocal": "2024-10-20T01:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.0
+    },
+    {
+      "timestampUtc": "2024-10-20T08:15:00+00:00",
+      "timestampLocal": "2024-10-20T01:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.0
+    },
+    {
+      "timestampUtc": "2024-10-20T08:30:00+00:00",
+      "timestampLocal": "2024-10-20T01:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.0
+    },
+    {
+      "timestampUtc": "2024-10-20T08:45:00+00:00",
+      "timestampLocal": "2024-10-20T01:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.0
+    },
+    {
+      "timestampUtc": "2024-10-20T09:00:00+00:00",
+      "timestampLocal": "2024-10-20T02:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.222222
+    },
+    {
+      "timestampUtc": "2024-10-20T09:15:00+00:00",
+      "timestampLocal": "2024-10-20T02:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.222222
+    },
+    {
+      "timestampUtc": "2024-10-20T09:30:00+00:00",
+      "timestampLocal": "2024-10-20T02:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.222222
+    },
+    {
+      "timestampUtc": "2024-10-20T09:45:00+00:00",
+      "timestampLocal": "2024-10-20T02:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.222222
+    },
+    {
+      "timestampUtc": "2024-10-20T10:00:00+00:00",
+      "timestampLocal": "2024-10-20T03:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T10:15:00+00:00",
+      "timestampLocal": "2024-10-20T03:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T10:30:00+00:00",
+      "timestampLocal": "2024-10-20T03:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T10:45:00+00:00",
+      "timestampLocal": "2024-10-20T03:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 6.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T11:00:00+00:00",
+      "timestampLocal": "2024-10-20T04:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 6.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T11:15:00+00:00",
+      "timestampLocal": "2024-10-20T04:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T11:30:00+00:00",
+      "timestampLocal": "2024-10-20T04:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T11:45:00+00:00",
+      "timestampLocal": "2024-10-20T04:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T12:00:00+00:00",
+      "timestampLocal": "2024-10-20T05:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T12:15:00+00:00",
+      "timestampLocal": "2024-10-20T05:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T12:30:00+00:00",
+      "timestampLocal": "2024-10-20T05:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T12:45:00+00:00",
+      "timestampLocal": "2024-10-20T05:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T13:00:00+00:00",
+      "timestampLocal": "2024-10-20T06:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T13:15:00+00:00",
+      "timestampLocal": "2024-10-20T06:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T13:30:00+00:00",
+      "timestampLocal": "2024-10-20T06:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T13:45:00+00:00",
+      "timestampLocal": "2024-10-20T06:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 5.277778
+    },
+    {
+      "timestampUtc": "2024-10-20T14:00:00+00:00",
+      "timestampLocal": "2024-10-20T07:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T14:15:00+00:00",
+      "timestampLocal": "2024-10-20T07:15:00-07:00",
+      "acPowerKw": 0.64,
+      "irradianceWm2": 2.066667,
+      "temperatureC": 8.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T14:30:00+00:00",
+      "timestampLocal": "2024-10-20T07:30:00-07:00",
+      "acPowerKw": 11.52,
+      "irradianceWm2": 11.533333,
+      "temperatureC": 8.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T14:45:00+00:00",
+      "timestampLocal": "2024-10-20T07:45:00-07:00",
+      "acPowerKw": 33.28,
+      "irradianceWm2": 27.8,
+      "temperatureC": 8.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T15:00:00+00:00",
+      "timestampLocal": "2024-10-20T08:00:00-07:00",
+      "acPowerKw": 81.92,
+      "irradianceWm2": 63.266667,
+      "temperatureC": 15.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T15:15:00+00:00",
+      "timestampLocal": "2024-10-20T08:15:00-07:00",
+      "acPowerKw": 140.16,
+      "irradianceWm2": 114.0,
+      "temperatureC": 15.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T15:30:00+00:00",
+      "timestampLocal": "2024-10-20T08:30:00-07:00",
+      "acPowerKw": 200.96,
+      "irradianceWm2": 190.566667,
+      "temperatureC": 15.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T15:45:00+00:00",
+      "timestampLocal": "2024-10-20T08:45:00-07:00",
+      "acPowerKw": 243.2,
+      "irradianceWm2": 295.633333,
+      "temperatureC": 15.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T16:00:00+00:00",
+      "timestampLocal": "2024-10-20T09:00:00-07:00",
+      "acPowerKw": 283.52,
+      "irradianceWm2": 347.5,
+      "temperatureC": 18.944444
+    },
+    {
+      "timestampUtc": "2024-10-20T16:15:00+00:00",
+      "timestampLocal": "2024-10-20T09:15:00-07:00",
+      "acPowerKw": 259.2,
+      "irradianceWm2": 315.566667,
+      "temperatureC": 18.944444
+    },
+    {
+      "timestampUtc": "2024-10-20T16:30:00+00:00",
+      "timestampLocal": "2024-10-20T09:30:00-07:00",
+      "acPowerKw": 368.64,
+      "irradianceWm2": 478.4,
+      "temperatureC": 18.944444
+    },
+    {
+      "timestampUtc": "2024-10-20T16:45:00+00:00",
+      "timestampLocal": "2024-10-20T09:45:00-07:00",
+      "acPowerKw": 394.24,
+      "irradianceWm2": 537.966667,
+      "temperatureC": 18.944444
+    },
+    {
+      "timestampUtc": "2024-10-20T17:00:00+00:00",
+      "timestampLocal": "2024-10-20T10:00:00-07:00",
+      "acPowerKw": 406.4,
+      "irradianceWm2": 557.8,
+      "temperatureC": 21.777778
+    },
+    {
+      "timestampUtc": "2024-10-20T17:15:00+00:00",
+      "timestampLocal": "2024-10-20T10:15:00-07:00",
+      "acPowerKw": 444.16,
+      "irradianceWm2": 609.8,
+      "temperatureC": 21.777778
+    },
+    {
+      "timestampUtc": "2024-10-20T17:30:00+00:00",
+      "timestampLocal": "2024-10-20T10:30:00-07:00",
+      "acPowerKw": 483.2,
+      "irradianceWm2": 695.866667,
+      "temperatureC": 21.777778
+    },
+    {
+      "timestampUtc": "2024-10-20T17:45:00+00:00",
+      "timestampLocal": "2024-10-20T10:45:00-07:00",
+      "acPowerKw": 484.48,
+      "irradianceWm2": 703.9,
+      "temperatureC": 21.777778
+    },
+    {
+      "timestampUtc": "2024-10-20T18:00:00+00:00",
+      "timestampLocal": "2024-10-20T11:00:00-07:00",
+      "acPowerKw": 519.039996,
+      "irradianceWm2": 783.233333,
+      "temperatureC": 23.111111
+    },
+    {
+      "timestampUtc": "2024-10-20T18:15:00+00:00",
+      "timestampLocal": "2024-10-20T11:15:00-07:00",
+      "acPowerKw": 526.08,
+      "irradianceWm2": 794.866667,
+      "temperatureC": 23.111111
+    },
+    {
+      "timestampUtc": "2024-10-20T18:30:00+00:00",
+      "timestampLocal": "2024-10-20T11:30:00-07:00",
+      "acPowerKw": 554.88,
+      "irradianceWm2": 844.6,
+      "temperatureC": 23.111111
+    },
+    {
+      "timestampUtc": "2024-10-20T18:45:00+00:00",
+      "timestampLocal": "2024-10-20T11:45:00-07:00",
+      "acPowerKw": 562.56,
+      "irradianceWm2": 880.633333,
+      "temperatureC": 23.111111
+    },
+    {
+      "timestampUtc": "2024-10-20T19:00:00+00:00",
+      "timestampLocal": "2024-10-20T12:00:00-07:00",
+      "acPowerKw": 569.6,
+      "irradianceWm2": 904.933333,
+      "temperatureC": 24.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T19:15:00+00:00",
+      "timestampLocal": "2024-10-20T12:15:00-07:00",
+      "acPowerKw": 573.44,
+      "irradianceWm2": 918.4,
+      "temperatureC": 24.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T19:30:00+00:00",
+      "timestampLocal": "2024-10-20T12:30:00-07:00",
+      "acPowerKw": 575.36,
+      "irradianceWm2": 927.033333,
+      "temperatureC": 24.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T19:45:00+00:00",
+      "timestampLocal": "2024-10-20T12:45:00-07:00",
+      "acPowerKw": 579.2,
+      "irradianceWm2": 934.3,
+      "temperatureC": 24.833333
+    },
+    {
+      "timestampUtc": "2024-10-20T20:00:00+00:00",
+      "timestampLocal": "2024-10-20T13:00:00-07:00",
+      "acPowerKw": 568.96,
+      "irradianceWm2": 941.5,
+      "temperatureC": 25.555556
+    },
+    {
+      "timestampUtc": "2024-10-20T20:15:00+00:00",
+      "timestampLocal": "2024-10-20T13:15:00-07:00",
+      "acPowerKw": 553.6,
+      "irradianceWm2": 918.333333,
+      "temperatureC": 25.555556
+    },
+    {
+      "timestampUtc": "2024-10-20T20:30:00+00:00",
+      "timestampLocal": "2024-10-20T13:30:00-07:00",
+      "acPowerKw": 537.6,
+      "irradianceWm2": 867.6,
+      "temperatureC": 25.555556
+    },
+    {
+      "timestampUtc": "2024-10-20T20:45:00+00:00",
+      "timestampLocal": "2024-10-20T13:45:00-07:00",
+      "acPowerKw": 561.28,
+      "irradianceWm2": 917.733333,
+      "temperatureC": 25.555556
+    },
+    {
+      "timestampUtc": "2024-10-20T21:00:00+00:00",
+      "timestampLocal": "2024-10-20T14:00:00-07:00",
+      "acPowerKw": 519.679996,
+      "irradianceWm2": 892.5,
+      "temperatureC": 25.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T21:15:00+00:00",
+      "timestampLocal": "2024-10-20T14:15:00-07:00",
+      "acPowerKw": 391.68,
+      "irradianceWm2": 638.366667,
+      "temperatureC": 25.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T21:30:00+00:00",
+      "timestampLocal": "2024-10-20T14:30:00-07:00",
+      "acPowerKw": 398.72,
+      "irradianceWm2": 664.7,
+      "temperatureC": 25.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T21:45:00+00:00",
+      "timestampLocal": "2024-10-20T14:45:00-07:00",
+      "acPowerKw": 336.64,
+      "irradianceWm2": 546.9,
+      "temperatureC": 25.166667
+    },
+    {
+      "timestampUtc": "2024-10-20T22:00:00+00:00",
+      "timestampLocal": "2024-10-20T15:00:00-07:00",
+      "acPowerKw": 292.48,
+      "irradianceWm2": 480.566667,
+      "temperatureC": 25.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T22:15:00+00:00",
+      "timestampLocal": "2024-10-20T15:15:00-07:00",
+      "acPowerKw": 293.76,
+      "irradianceWm2": 442.433333,
+      "temperatureC": 25.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T22:30:00+00:00",
+      "timestampLocal": "2024-10-20T15:30:00-07:00",
+      "acPowerKw": 280.32,
+      "irradianceWm2": 444.633333,
+      "temperatureC": 25.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T22:45:00+00:00",
+      "timestampLocal": "2024-10-20T15:45:00-07:00",
+      "acPowerKw": 284.8,
+      "irradianceWm2": 442.233333,
+      "temperatureC": 25.055556
+    },
+    {
+      "timestampUtc": "2024-10-20T23:00:00+00:00",
+      "timestampLocal": "2024-10-20T16:00:00-07:00",
+      "acPowerKw": 266.88,
+      "irradianceWm2": 412.4,
+      "temperatureC": 23.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T23:15:00+00:00",
+      "timestampLocal": "2024-10-20T16:15:00-07:00",
+      "acPowerKw": 218.88,
+      "irradianceWm2": 396.033333,
+      "temperatureC": 23.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T23:30:00+00:00",
+      "timestampLocal": "2024-10-20T16:30:00-07:00",
+      "acPowerKw": 152.32,
+      "irradianceWm2": 266.0,
+      "temperatureC": 23.888889
+    },
+    {
+      "timestampUtc": "2024-10-20T23:45:00+00:00",
+      "timestampLocal": "2024-10-20T16:45:00-07:00",
+      "acPowerKw": 104.32,
+      "irradianceWm2": 166.666667,
+      "temperatureC": 23.888889
+    },
+    {
+      "timestampUtc": "2024-10-21T00:00:00+00:00",
+      "timestampLocal": "2024-10-20T17:00:00-07:00",
+      "acPowerKw": 143.36,
+      "irradianceWm2": 222.4,
+      "temperatureC": 19.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T00:15:00+00:00",
+      "timestampLocal": "2024-10-20T17:15:00-07:00",
+      "acPowerKw": 110.08,
+      "irradianceWm2": 256.333333,
+      "temperatureC": 19.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T00:30:00+00:00",
+      "timestampLocal": "2024-10-20T17:30:00-07:00",
+      "acPowerKw": 74.23999999999998,
+      "irradianceWm2": 210.5,
+      "temperatureC": 19.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T00:45:00+00:00",
+      "timestampLocal": "2024-10-20T17:45:00-07:00",
+      "acPowerKw": 25.6,
+      "irradianceWm2": 67.766667,
+      "temperatureC": 19.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T01:00:00+00:00",
+      "timestampLocal": "2024-10-20T18:00:00-07:00",
+      "acPowerKw": 4.48,
+      "irradianceWm2": 19.366667,
+      "temperatureC": 16.0
+    },
+    {
+      "timestampUtc": "2024-10-21T01:15:00+00:00",
+      "timestampLocal": "2024-10-20T18:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 2.166667,
+      "temperatureC": 16.0
+    },
+    {
+      "timestampUtc": "2024-10-21T01:30:00+00:00",
+      "timestampLocal": "2024-10-20T18:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 16.0
+    },
+    {
+      "timestampUtc": "2024-10-21T01:45:00+00:00",
+      "timestampLocal": "2024-10-20T18:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 16.0
+    },
+    {
+      "timestampUtc": "2024-10-21T02:00:00+00:00",
+      "timestampLocal": "2024-10-20T19:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T02:15:00+00:00",
+      "timestampLocal": "2024-10-20T19:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T02:30:00+00:00",
+      "timestampLocal": "2024-10-20T19:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T02:45:00+00:00",
+      "timestampLocal": "2024-10-20T19:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T03:00:00+00:00",
+      "timestampLocal": "2024-10-20T20:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T03:15:00+00:00",
+      "timestampLocal": "2024-10-20T20:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T03:30:00+00:00",
+      "timestampLocal": "2024-10-20T20:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T03:45:00+00:00",
+      "timestampLocal": "2024-10-20T20:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.777778
+    },
+    {
+      "timestampUtc": "2024-10-21T04:00:00+00:00",
+      "timestampLocal": "2024-10-20T21:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T04:15:00+00:00",
+      "timestampLocal": "2024-10-20T21:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T04:30:00+00:00",
+      "timestampLocal": "2024-10-20T21:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T04:45:00+00:00",
+      "timestampLocal": "2024-10-20T21:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T05:00:00+00:00",
+      "timestampLocal": "2024-10-20T22:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T05:15:00+00:00",
+      "timestampLocal": "2024-10-20T22:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T05:30:00+00:00",
+      "timestampLocal": "2024-10-20T22:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T05:45:00+00:00",
+      "timestampLocal": "2024-10-20T22:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T06:00:00+00:00",
+      "timestampLocal": "2024-10-20T23:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T06:15:00+00:00",
+      "timestampLocal": "2024-10-20T23:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T06:30:00+00:00",
+      "timestampLocal": "2024-10-20T23:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T06:45:00+00:00",
+      "timestampLocal": "2024-10-20T23:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T07:00:00+00:00",
+      "timestampLocal": "2024-10-21T00:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.666667
+    },
+    {
+      "timestampUtc": "2024-10-21T07:15:00+00:00",
+      "timestampLocal": "2024-10-21T00:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.666667
+    },
+    {
+      "timestampUtc": "2024-10-21T07:30:00+00:00",
+      "timestampLocal": "2024-10-21T00:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.666667
+    },
+    {
+      "timestampUtc": "2024-10-21T07:45:00+00:00",
+      "timestampLocal": "2024-10-21T00:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.666667
+    },
+    {
+      "timestampUtc": "2024-10-21T08:00:00+00:00",
+      "timestampLocal": "2024-10-21T01:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.388889
+    },
+    {
+      "timestampUtc": "2024-10-21T08:15:00+00:00",
+      "timestampLocal": "2024-10-21T01:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.388889
+    },
+    {
+      "timestampUtc": "2024-10-21T08:30:00+00:00",
+      "timestampLocal": "2024-10-21T01:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.388889
+    },
+    {
+      "timestampUtc": "2024-10-21T08:45:00+00:00",
+      "timestampLocal": "2024-10-21T01:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.388889
+    },
+    {
+      "timestampUtc": "2024-10-21T09:00:00+00:00",
+      "timestampLocal": "2024-10-21T02:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.5
+    },
+    {
+      "timestampUtc": "2024-10-21T09:15:00+00:00",
+      "timestampLocal": "2024-10-21T02:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.5
+    },
+    {
+      "timestampUtc": "2024-10-21T09:30:00+00:00",
+      "timestampLocal": "2024-10-21T02:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.5
+    },
+    {
+      "timestampUtc": "2024-10-21T09:45:00+00:00",
+      "timestampLocal": "2024-10-21T02:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 9.5
+    },
+    {
+      "timestampUtc": "2024-10-21T10:00:00+00:00",
+      "timestampLocal": "2024-10-21T03:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.611111
+    },
+    {
+      "timestampUtc": "2024-10-21T10:15:00+00:00",
+      "timestampLocal": "2024-10-21T03:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.611111
+    },
+    {
+      "timestampUtc": "2024-10-21T10:30:00+00:00",
+      "timestampLocal": "2024-10-21T03:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.611111
+    },
+    {
+      "timestampUtc": "2024-10-21T10:45:00+00:00",
+      "timestampLocal": "2024-10-21T03:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.611111
+    },
+    {
+      "timestampUtc": "2024-10-21T11:00:00+00:00",
+      "timestampLocal": "2024-10-21T04:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T11:15:00+00:00",
+      "timestampLocal": "2024-10-21T04:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T11:30:00+00:00",
+      "timestampLocal": "2024-10-21T04:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T11:45:00+00:00",
+      "timestampLocal": "2024-10-21T04:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T12:00:00+00:00",
+      "timestampLocal": "2024-10-21T05:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.277778
+    },
+    {
+      "timestampUtc": "2024-10-21T12:15:00+00:00",
+      "timestampLocal": "2024-10-21T05:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 9.277778
+    },
+    {
+      "timestampUtc": "2024-10-21T12:30:00+00:00",
+      "timestampLocal": "2024-10-21T05:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.277778
+    },
+    {
+      "timestampUtc": "2024-10-21T12:45:00+00:00",
+      "timestampLocal": "2024-10-21T05:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.277778
+    },
+    {
+      "timestampUtc": "2024-10-21T13:00:00+00:00",
+      "timestampLocal": "2024-10-21T06:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T13:15:00+00:00",
+      "timestampLocal": "2024-10-21T06:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T13:30:00+00:00",
+      "timestampLocal": "2024-10-21T06:30:00-07:00",
+      "acPowerKw": 0.64,
+      "irradianceWm2": null,
+      "temperatureC": 7.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T13:45:00+00:00",
+      "timestampLocal": "2024-10-21T06:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.833333
+    },
+    {
+      "timestampUtc": "2024-10-21T14:00:00+00:00",
+      "timestampLocal": "2024-10-21T07:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T14:15:00+00:00",
+      "timestampLocal": "2024-10-21T07:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.6,
+      "temperatureC": 11.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T14:30:00+00:00",
+      "timestampLocal": "2024-10-21T07:30:00-07:00",
+      "acPowerKw": 7.679999999999999,
+      "irradianceWm2": 8.033333,
+      "temperatureC": 11.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T14:45:00+00:00",
+      "timestampLocal": "2024-10-21T07:45:00-07:00",
+      "acPowerKw": 30.08,
+      "irradianceWm2": 19.966667,
+      "temperatureC": 11.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T15:00:00+00:00",
+      "timestampLocal": "2024-10-21T08:00:00-07:00",
+      "acPowerKw": 76.15999999999998,
+      "irradianceWm2": 67.333333,
+      "temperatureC": 15.333333
+    },
+    {
+      "timestampUtc": "2024-10-21T15:15:00+00:00",
+      "timestampLocal": "2024-10-21T08:15:00-07:00",
+      "acPowerKw": 143.36,
+      "irradianceWm2": 110.5,
+      "temperatureC": 15.333333
+    },
+    {
+      "timestampUtc": "2024-10-21T15:30:00+00:00",
+      "timestampLocal": "2024-10-21T08:30:00-07:00",
+      "acPowerKw": 196.48,
+      "irradianceWm2": 124.766667,
+      "temperatureC": 15.333333
+    },
+    {
+      "timestampUtc": "2024-10-21T15:45:00+00:00",
+      "timestampLocal": "2024-10-21T08:45:00-07:00",
+      "acPowerKw": 240.64,
+      "irradianceWm2": 288.066667,
+      "temperatureC": 15.333333
+    },
+    {
+      "timestampUtc": "2024-10-21T16:00:00+00:00",
+      "timestampLocal": "2024-10-21T09:00:00-07:00",
+      "acPowerKw": 282.88,
+      "irradianceWm2": 352.8,
+      "temperatureC": 18.5
+    },
+    {
+      "timestampUtc": "2024-10-21T16:15:00+00:00",
+      "timestampLocal": "2024-10-21T09:15:00-07:00",
+      "acPowerKw": 321.92,
+      "irradianceWm2": 416.866667,
+      "temperatureC": 18.5
+    },
+    {
+      "timestampUtc": "2024-10-21T16:30:00+00:00",
+      "timestampLocal": "2024-10-21T09:30:00-07:00",
+      "acPowerKw": 358.4,
+      "irradianceWm2": 478.966667,
+      "temperatureC": 18.5
+    },
+    {
+      "timestampUtc": "2024-10-21T16:45:00+00:00",
+      "timestampLocal": "2024-10-21T09:45:00-07:00",
+      "acPowerKw": 392.32,
+      "irradianceWm2": 537.266667,
+      "temperatureC": 18.5
+    },
+    {
+      "timestampUtc": "2024-10-21T17:00:00+00:00",
+      "timestampLocal": "2024-10-21T10:00:00-07:00",
+      "acPowerKw": 424.32,
+      "irradianceWm2": 591.166667,
+      "temperatureC": 22.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T17:15:00+00:00",
+      "timestampLocal": "2024-10-21T10:15:00-07:00",
+      "acPowerKw": 453.76,
+      "irradianceWm2": 646.133333,
+      "temperatureC": 22.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T17:30:00+00:00",
+      "timestampLocal": "2024-10-21T10:30:00-07:00",
+      "acPowerKw": 479.36,
+      "irradianceWm2": 696.0,
+      "temperatureC": 22.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T17:45:00+00:00",
+      "timestampLocal": "2024-10-21T10:45:00-07:00",
+      "acPowerKw": 499.84,
+      "irradianceWm2": 738.433333,
+      "temperatureC": 22.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T18:00:00+00:00",
+      "timestampLocal": "2024-10-21T11:00:00-07:00",
+      "acPowerKw": 517.76,
+      "irradianceWm2": 777.666667,
+      "temperatureC": 24.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T18:15:00+00:00",
+      "timestampLocal": "2024-10-21T11:15:00-07:00",
+      "acPowerKw": 535.039996,
+      "irradianceWm2": 806.833333,
+      "temperatureC": 24.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T18:30:00+00:00",
+      "timestampLocal": "2024-10-21T11:30:00-07:00",
+      "acPowerKw": 548.48,
+      "irradianceWm2": 840.133333,
+      "temperatureC": 24.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T18:45:00+00:00",
+      "timestampLocal": "2024-10-21T11:45:00-07:00",
+      "acPowerKw": 558.72,
+      "irradianceWm2": 868.066667,
+      "temperatureC": 24.444444
+    },
+    {
+      "timestampUtc": "2024-10-21T19:00:00+00:00",
+      "timestampLocal": "2024-10-21T12:00:00-07:00",
+      "acPowerKw": 568.96,
+      "irradianceWm2": 894.933333,
+      "temperatureC": 26.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T19:15:00+00:00",
+      "timestampLocal": "2024-10-21T12:15:00-07:00",
+      "acPowerKw": 568.32,
+      "irradianceWm2": 920.866667,
+      "temperatureC": 26.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T19:30:00+00:00",
+      "timestampLocal": "2024-10-21T12:30:00-07:00",
+      "acPowerKw": 575.36,
+      "irradianceWm2": 927.1,
+      "temperatureC": 26.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T19:45:00+00:00",
+      "timestampLocal": "2024-10-21T12:45:00-07:00",
+      "acPowerKw": 554.24,
+      "irradianceWm2": 933.566667,
+      "temperatureC": 26.111111
+    },
+    {
+      "timestampUtc": "2024-10-21T20:00:00+00:00",
+      "timestampLocal": "2024-10-21T13:00:00-07:00",
+      "acPowerKw": 493.44,
+      "irradianceWm2": 905.766667,
+      "temperatureC": 27.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T20:15:00+00:00",
+      "timestampLocal": "2024-10-21T13:15:00-07:00",
+      "acPowerKw": 483.2,
+      "irradianceWm2": 1039.933333,
+      "temperatureC": 27.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T20:30:00+00:00",
+      "timestampLocal": "2024-10-21T13:30:00-07:00",
+      "acPowerKw": 469.12,
+      "irradianceWm2": 990.433333,
+      "temperatureC": 27.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T20:45:00+00:00",
+      "timestampLocal": "2024-10-21T13:45:00-07:00",
+      "acPowerKw": 479.36,
+      "irradianceWm2": 1007.3,
+      "temperatureC": 27.055556
+    },
+    {
+      "timestampUtc": "2024-10-21T21:00:00+00:00",
+      "timestampLocal": "2024-10-21T14:00:00-07:00",
+      "acPowerKw": 463.36,
+      "irradianceWm2": 975.866667,
+      "temperatureC": 27.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T21:15:00+00:00",
+      "timestampLocal": "2024-10-21T14:15:00-07:00",
+      "acPowerKw": 424.32,
+      "irradianceWm2": 887.866667,
+      "temperatureC": 27.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T21:30:00+00:00",
+      "timestampLocal": "2024-10-21T14:30:00-07:00",
+      "acPowerKw": 400.64,
+      "irradianceWm2": 833.133333,
+      "temperatureC": 27.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T21:45:00+00:00",
+      "timestampLocal": "2024-10-21T14:45:00-07:00",
+      "acPowerKw": 383.36,
+      "irradianceWm2": 797.733333,
+      "temperatureC": 27.166667
+    },
+    {
+      "timestampUtc": "2024-10-21T22:00:00+00:00",
+      "timestampLocal": "2024-10-21T15:00:00-07:00",
+      "acPowerKw": 365.44,
+      "irradianceWm2": 762.3,
+      "temperatureC": 26.888889
+    },
+    {
+      "timestampUtc": "2024-10-21T22:15:00+00:00",
+      "timestampLocal": "2024-10-21T15:15:00-07:00",
+      "acPowerKw": 354.56,
+      "irradianceWm2": 719.1,
+      "temperatureC": 26.888889
+    },
+    {
+      "timestampUtc": "2024-10-21T22:30:00+00:00",
+      "timestampLocal": "2024-10-21T15:30:00-07:00",
+      "acPowerKw": 340.48,
+      "irradianceWm2": 673.166667,
+      "temperatureC": 26.888889
+    },
+    {
+      "timestampUtc": "2024-10-21T22:45:00+00:00",
+      "timestampLocal": "2024-10-21T15:45:00-07:00",
+      "acPowerKw": 315.52,
+      "irradianceWm2": 622.5,
+      "temperatureC": 26.888889
+    },
+    {
+      "timestampUtc": "2024-10-21T23:00:00+00:00",
+      "timestampLocal": "2024-10-21T16:00:00-07:00",
+      "acPowerKw": 286.08,
+      "irradianceWm2": 566.4,
+      "temperatureC": 23.944444
+    },
+    {
+      "timestampUtc": "2024-10-21T23:15:00+00:00",
+      "timestampLocal": "2024-10-21T16:15:00-07:00",
+      "acPowerKw": 252.8,
+      "irradianceWm2": 505.366667,
+      "temperatureC": 23.944444
+    },
+    {
+      "timestampUtc": "2024-10-21T23:30:00+00:00",
+      "timestampLocal": "2024-10-21T16:30:00-07:00",
+      "acPowerKw": 218.24,
+      "irradianceWm2": 443.466667,
+      "temperatureC": 23.944444
+    },
+    {
+      "timestampUtc": "2024-10-21T23:45:00+00:00",
+      "timestampLocal": "2024-10-21T16:45:00-07:00",
+      "acPowerKw": 181.12,
+      "irradianceWm2": 377.366667,
+      "temperatureC": 23.944444
+    },
+    {
+      "timestampUtc": "2024-10-22T00:00:00+00:00",
+      "timestampLocal": "2024-10-21T17:00:00-07:00",
+      "acPowerKw": 133.12,
+      "irradianceWm2": 308.866667,
+      "temperatureC": 20.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T00:15:00+00:00",
+      "timestampLocal": "2024-10-21T17:15:00-07:00",
+      "acPowerKw": 55.68,
+      "irradianceWm2": 232.266667,
+      "temperatureC": 20.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T00:30:00+00:00",
+      "timestampLocal": "2024-10-21T17:30:00-07:00",
+      "acPowerKw": 30.72,
+      "irradianceWm2": 121.566667,
+      "temperatureC": 20.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T00:45:00+00:00",
+      "timestampLocal": "2024-10-21T17:45:00-07:00",
+      "acPowerKw": 19.84,
+      "irradianceWm2": 88.3,
+      "temperatureC": 20.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T01:00:00+00:00",
+      "timestampLocal": "2024-10-21T18:00:00-07:00",
+      "acPowerKw": 5.12,
+      "irradianceWm2": 32.966667,
+      "temperatureC": 16.055556
+    },
+    {
+      "timestampUtc": "2024-10-22T01:15:00+00:00",
+      "timestampLocal": "2024-10-21T18:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 4.033333,
+      "temperatureC": 16.055556
+    },
+    {
+      "timestampUtc": "2024-10-22T01:30:00+00:00",
+      "timestampLocal": "2024-10-21T18:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 16.055556
+    },
+    {
+      "timestampUtc": "2024-10-22T01:45:00+00:00",
+      "timestampLocal": "2024-10-21T18:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 16.055556
+    },
+    {
+      "timestampUtc": "2024-10-22T02:00:00+00:00",
+      "timestampLocal": "2024-10-21T19:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T02:15:00+00:00",
+      "timestampLocal": "2024-10-21T19:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T02:30:00+00:00",
+      "timestampLocal": "2024-10-21T19:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T02:45:00+00:00",
+      "timestampLocal": "2024-10-21T19:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T03:00:00+00:00",
+      "timestampLocal": "2024-10-21T20:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T03:15:00+00:00",
+      "timestampLocal": "2024-10-21T20:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T03:30:00+00:00",
+      "timestampLocal": "2024-10-21T20:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T03:45:00+00:00",
+      "timestampLocal": "2024-10-21T20:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 12.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T04:00:00+00:00",
+      "timestampLocal": "2024-10-21T21:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T04:15:00+00:00",
+      "timestampLocal": "2024-10-21T21:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 11.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T04:30:00+00:00",
+      "timestampLocal": "2024-10-21T21:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 11.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T04:45:00+00:00",
+      "timestampLocal": "2024-10-21T21:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T05:00:00+00:00",
+      "timestampLocal": "2024-10-21T22:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T05:15:00+00:00",
+      "timestampLocal": "2024-10-21T22:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T05:30:00+00:00",
+      "timestampLocal": "2024-10-21T22:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T05:45:00+00:00",
+      "timestampLocal": "2024-10-21T22:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.833333
+    },
+    {
+      "timestampUtc": "2024-10-22T06:00:00+00:00",
+      "timestampLocal": "2024-10-21T23:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.888889
+    },
+    {
+      "timestampUtc": "2024-10-22T06:15:00+00:00",
+      "timestampLocal": "2024-10-21T23:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 10.888889
+    },
+    {
+      "timestampUtc": "2024-10-22T06:30:00+00:00",
+      "timestampLocal": "2024-10-21T23:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.888889
+    },
+    {
+      "timestampUtc": "2024-10-22T06:45:00+00:00",
+      "timestampLocal": "2024-10-21T23:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.888889
+    },
+    {
+      "timestampUtc": "2024-10-22T07:00:00+00:00",
+      "timestampLocal": "2024-10-22T00:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T07:15:00+00:00",
+      "timestampLocal": "2024-10-22T00:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T07:30:00+00:00",
+      "timestampLocal": "2024-10-22T00:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T07:45:00+00:00",
+      "timestampLocal": "2024-10-22T00:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T08:00:00+00:00",
+      "timestampLocal": "2024-10-22T01:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.277778
+    },
+    {
+      "timestampUtc": "2024-10-22T08:15:00+00:00",
+      "timestampLocal": "2024-10-22T01:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 8.277778
+    },
+    {
+      "timestampUtc": "2024-10-22T08:30:00+00:00",
+      "timestampLocal": "2024-10-22T01:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.277778
+    },
+    {
+      "timestampUtc": "2024-10-22T08:45:00+00:00",
+      "timestampLocal": "2024-10-22T01:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 8.277778
+    },
+    {
+      "timestampUtc": "2024-10-22T09:00:00+00:00",
+      "timestampLocal": "2024-10-22T02:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T09:15:00+00:00",
+      "timestampLocal": "2024-10-22T02:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T09:30:00+00:00",
+      "timestampLocal": "2024-10-22T02:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 7.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T09:45:00+00:00",
+      "timestampLocal": "2024-10-22T02:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T10:00:00+00:00",
+      "timestampLocal": "2024-10-22T03:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T10:15:00+00:00",
+      "timestampLocal": "2024-10-22T03:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T10:30:00+00:00",
+      "timestampLocal": "2024-10-22T03:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T10:45:00+00:00",
+      "timestampLocal": "2024-10-22T03:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 6.444444
+    },
+    {
+      "timestampUtc": "2024-10-22T11:00:00+00:00",
+      "timestampLocal": "2024-10-22T04:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.166667
+    },
+    {
+      "timestampUtc": "2024-10-22T11:15:00+00:00",
+      "timestampLocal": "2024-10-22T04:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.166667
+    },
+    {
+      "timestampUtc": "2024-10-22T11:30:00+00:00",
+      "timestampLocal": "2024-10-22T04:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.166667
+    },
+    {
+      "timestampUtc": "2024-10-22T11:45:00+00:00",
+      "timestampLocal": "2024-10-22T04:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.166667
+    },
+    {
+      "timestampUtc": "2024-10-22T12:00:00+00:00",
+      "timestampLocal": "2024-10-22T05:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 7.611111
+    },
+    {
+      "timestampUtc": "2024-10-22T12:15:00+00:00",
+      "timestampLocal": "2024-10-22T05:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.611111
+    },
+    {
+      "timestampUtc": "2024-10-22T12:30:00+00:00",
+      "timestampLocal": "2024-10-22T05:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.611111
+    },
+    {
+      "timestampUtc": "2024-10-22T12:45:00+00:00",
+      "timestampLocal": "2024-10-22T05:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.611111
+    },
+    {
+      "timestampUtc": "2024-10-22T13:00:00+00:00",
+      "timestampLocal": "2024-10-22T06:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.5
+    },
+    {
+      "timestampUtc": "2024-10-22T13:15:00+00:00",
+      "timestampLocal": "2024-10-22T06:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.5
+    },
+    {
+      "timestampUtc": "2024-10-22T13:30:00+00:00",
+      "timestampLocal": "2024-10-22T06:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 7.5
+    },
+    {
+      "timestampUtc": "2024-10-22T13:45:00+00:00",
+      "timestampLocal": "2024-10-22T06:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 7.5
+    },
+    {
+      "timestampUtc": "2024-10-22T14:00:00+00:00",
+      "timestampLocal": "2024-10-22T07:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.5
+    },
+    {
+      "timestampUtc": "2024-10-22T14:15:00+00:00",
+      "timestampLocal": "2024-10-22T07:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.533333,
+      "temperatureC": 11.5
+    },
+    {
+      "timestampUtc": "2024-10-22T14:30:00+00:00",
+      "timestampLocal": "2024-10-22T07:30:00-07:00",
+      "acPowerKw": 4.48,
+      "irradianceWm2": 7.2,
+      "temperatureC": 11.5
+    },
+    {
+      "timestampUtc": "2024-10-22T14:45:00+00:00",
+      "timestampLocal": "2024-10-22T07:45:00-07:00",
+      "acPowerKw": 15.36,
+      "irradianceWm2": 21.666667,
+      "temperatureC": 11.5
+    },
+    {
+      "timestampUtc": "2024-10-22T15:00:00+00:00",
+      "timestampLocal": "2024-10-22T08:00:00-07:00",
+      "acPowerKw": 21.76,
+      "irradianceWm2": 31.2,
+      "temperatureC": 16.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T15:15:00+00:00",
+      "timestampLocal": "2024-10-22T08:15:00-07:00",
+      "acPowerKw": 45.44,
+      "irradianceWm2": 43.1,
+      "temperatureC": 16.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T15:30:00+00:00",
+      "timestampLocal": "2024-10-22T08:30:00-07:00",
+      "acPowerKw": 47.36,
+      "irradianceWm2": 49.8,
+      "temperatureC": 16.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T15:45:00+00:00",
+      "timestampLocal": "2024-10-22T08:45:00-07:00",
+      "acPowerKw": 146.56,
+      "irradianceWm2": 208.933333,
+      "temperatureC": 16.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T16:00:00+00:00",
+      "timestampLocal": "2024-10-22T09:00:00-07:00",
+      "acPowerKw": 220.8,
+      "irradianceWm2": 298.1,
+      "temperatureC": 19.0
+    },
+    {
+      "timestampUtc": "2024-10-22T16:15:00+00:00",
+      "timestampLocal": "2024-10-22T09:15:00-07:00",
+      "acPowerKw": 280.96,
+      "irradianceWm2": 417.7,
+      "temperatureC": 19.0
+    },
+    {
+      "timestampUtc": "2024-10-22T16:30:00+00:00",
+      "timestampLocal": "2024-10-22T09:30:00-07:00",
+      "acPowerKw": 310.4,
+      "irradianceWm2": 490.633333,
+      "temperatureC": 19.0
+    },
+    {
+      "timestampUtc": "2024-10-22T16:45:00+00:00",
+      "timestampLocal": "2024-10-22T09:45:00-07:00",
+      "acPowerKw": 353.28,
+      "irradianceWm2": 563.833333,
+      "temperatureC": 19.0
+    },
+    {
+      "timestampUtc": "2024-10-22T17:00:00+00:00",
+      "timestampLocal": "2024-10-22T10:00:00-07:00",
+      "acPowerKw": 382.08,
+      "irradianceWm2": 637.233333,
+      "temperatureC": 20.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T17:15:00+00:00",
+      "timestampLocal": "2024-10-22T10:15:00-07:00",
+      "acPowerKw": 340.48,
+      "irradianceWm2": 615.6,
+      "temperatureC": 20.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T17:30:00+00:00",
+      "timestampLocal": "2024-10-22T10:30:00-07:00",
+      "acPowerKw": 287.36,
+      "irradianceWm2": 547.733333,
+      "temperatureC": 20.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T17:45:00+00:00",
+      "timestampLocal": "2024-10-22T10:45:00-07:00",
+      "acPowerKw": 229.12,
+      "irradianceWm2": 312.1,
+      "temperatureC": 20.666667
+    },
+    {
+      "timestampUtc": "2024-10-22T18:00:00+00:00",
+      "timestampLocal": "2024-10-22T11:00:00-07:00",
+      "acPowerKw": 439.04,
+      "irradianceWm2": 745.133333,
+      "temperatureC": 22.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T18:15:00+00:00",
+      "timestampLocal": "2024-10-22T11:15:00-07:00",
+      "acPowerKw": 463.36,
+      "irradianceWm2": 806.3,
+      "temperatureC": 22.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T18:30:00+00:00",
+      "timestampLocal": "2024-10-22T11:30:00-07:00",
+      "acPowerKw": 462.72,
+      "irradianceWm2": 796.033333,
+      "temperatureC": 22.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T18:45:00+00:00",
+      "timestampLocal": "2024-10-22T11:45:00-07:00",
+      "acPowerKw": 460.16,
+      "irradianceWm2": 840.866667,
+      "temperatureC": 22.333333
+    },
+    {
+      "timestampUtc": "2024-10-22T19:00:00+00:00",
+      "timestampLocal": "2024-10-22T12:00:00-07:00",
+      "acPowerKw": 479.36,
+      "irradianceWm2": 870.866667,
+      "temperatureC": 23.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T19:15:00+00:00",
+      "timestampLocal": "2024-10-22T12:15:00-07:00",
+      "acPowerKw": 494.72,
+      "irradianceWm2": 922.966667,
+      "temperatureC": 23.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T19:30:00+00:00",
+      "timestampLocal": "2024-10-22T12:30:00-07:00",
+      "acPowerKw": 480.0,
+      "irradianceWm2": 915.2,
+      "temperatureC": 23.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T19:45:00+00:00",
+      "timestampLocal": "2024-10-22T12:45:00-07:00",
+      "acPowerKw": 467.84,
+      "irradianceWm2": 840.5,
+      "temperatureC": 23.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T20:00:00+00:00",
+      "timestampLocal": "2024-10-22T13:00:00-07:00",
+      "acPowerKw": 476.16,
+      "irradianceWm2": 927.233333,
+      "temperatureC": 25.222222
+    },
+    {
+      "timestampUtc": "2024-10-22T20:15:00+00:00",
+      "timestampLocal": "2024-10-22T13:15:00-07:00",
+      "acPowerKw": 473.6,
+      "irradianceWm2": 826.666667,
+      "temperatureC": 25.222222
+    },
+    {
+      "timestampUtc": "2024-10-22T20:30:00+00:00",
+      "timestampLocal": "2024-10-22T13:30:00-07:00",
+      "acPowerKw": 453.76,
+      "irradianceWm2": 860.433333,
+      "temperatureC": 25.222222
+    },
+    {
+      "timestampUtc": "2024-10-22T20:45:00+00:00",
+      "timestampLocal": "2024-10-22T13:45:00-07:00",
+      "acPowerKw": 472.96,
+      "irradianceWm2": 841.066667,
+      "temperatureC": 25.222222
+    },
+    {
+      "timestampUtc": "2024-10-22T21:00:00+00:00",
+      "timestampLocal": "2024-10-22T14:00:00-07:00",
+      "acPowerKw": 487.04,
+      "irradianceWm2": 876.333333,
+      "temperatureC": 25.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T21:15:00+00:00",
+      "timestampLocal": "2024-10-22T14:15:00-07:00",
+      "acPowerKw": 500.48,
+      "irradianceWm2": 781.566667,
+      "temperatureC": 25.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T21:30:00+00:00",
+      "timestampLocal": "2024-10-22T14:30:00-07:00",
+      "acPowerKw": 579.2,
+      "irradianceWm2": 800.266667,
+      "temperatureC": 25.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T21:45:00+00:00",
+      "timestampLocal": "2024-10-22T14:45:00-07:00",
+      "acPowerKw": 557.44,
+      "irradianceWm2": 792.2,
+      "temperatureC": 25.777778
+    },
+    {
+      "timestampUtc": "2024-10-22T22:00:00+00:00",
+      "timestampLocal": "2024-10-22T15:00:00-07:00",
+      "acPowerKw": 520.96,
+      "irradianceWm2": 730.2,
+      "temperatureC": 27.0
+    },
+    {
+      "timestampUtc": "2024-10-22T22:15:00+00:00",
+      "timestampLocal": "2024-10-22T15:15:00-07:00",
+      "acPowerKw": 496.0,
+      "irradianceWm2": 720.933333,
+      "temperatureC": 27.0
+    },
+    {
+      "timestampUtc": "2024-10-22T22:30:00+00:00",
+      "timestampLocal": "2024-10-22T15:30:00-07:00",
+      "acPowerKw": 462.72,
+      "irradianceWm2": 643.066667,
+      "temperatureC": 27.0
+    },
+    {
+      "timestampUtc": "2024-10-22T22:45:00+00:00",
+      "timestampLocal": "2024-10-22T15:45:00-07:00",
+      "acPowerKw": 428.8,
+      "irradianceWm2": 620.933333,
+      "temperatureC": 27.0
+    },
+    {
+      "timestampUtc": "2024-10-22T23:00:00+00:00",
+      "timestampLocal": "2024-10-22T16:00:00-07:00",
+      "acPowerKw": 382.08,
+      "irradianceWm2": 550.733333,
+      "temperatureC": 25.722222
+    },
+    {
+      "timestampUtc": "2024-10-22T23:15:00+00:00",
+      "timestampLocal": "2024-10-22T16:15:00-07:00",
+      "acPowerKw": 328.96,
+      "irradianceWm2": 487.733333,
+      "temperatureC": 25.722222
+    },
+    {
+      "timestampUtc": "2024-10-22T23:30:00+00:00",
+      "timestampLocal": "2024-10-22T16:30:00-07:00",
+      "acPowerKw": 289.28,
+      "irradianceWm2": 430.366667,
+      "temperatureC": 25.722222
+    },
+    {
+      "timestampUtc": "2024-10-22T23:45:00+00:00",
+      "timestampLocal": "2024-10-22T16:45:00-07:00",
+      "acPowerKw": 248.32,
+      "irradianceWm2": 388.566667,
+      "temperatureC": 25.722222
+    },
+    {
+      "timestampUtc": "2024-10-23T00:00:00+00:00",
+      "timestampLocal": "2024-10-22T17:00:00-07:00",
+      "acPowerKw": 181.76,
+      "irradianceWm2": 317.9,
+      "temperatureC": 19.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T00:15:00+00:00",
+      "timestampLocal": "2024-10-22T17:15:00-07:00",
+      "acPowerKw": 86.4,
+      "irradianceWm2": 217.033333,
+      "temperatureC": 19.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T00:30:00+00:00",
+      "timestampLocal": "2024-10-22T17:30:00-07:00",
+      "acPowerKw": 61.44,
+      "irradianceWm2": 155.7,
+      "temperatureC": 19.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T00:45:00+00:00",
+      "timestampLocal": "2024-10-22T17:45:00-07:00",
+      "acPowerKw": 30.08,
+      "irradianceWm2": 96.433333,
+      "temperatureC": 19.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T01:00:00+00:00",
+      "timestampLocal": "2024-10-22T18:00:00-07:00",
+      "acPowerKw": 8.32,
+      "irradianceWm2": 27.966667,
+      "temperatureC": null
+    },
+    {
+      "timestampUtc": "2024-10-23T01:15:00+00:00",
+      "timestampLocal": "2024-10-22T18:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 3.8,
+      "temperatureC": null
+    },
+    {
+      "timestampUtc": "2024-10-23T01:30:00+00:00",
+      "timestampLocal": "2024-10-22T18:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": null
+    },
+    {
+      "timestampUtc": "2024-10-23T01:45:00+00:00",
+      "timestampLocal": "2024-10-22T18:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": null
+    },
+    {
+      "timestampUtc": "2024-10-23T02:00:00+00:00",
+      "timestampLocal": "2024-10-22T19:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.111111
+    },
+    {
+      "timestampUtc": "2024-10-23T02:15:00+00:00",
+      "timestampLocal": "2024-10-22T19:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 13.111111
+    },
+    {
+      "timestampUtc": "2024-10-23T02:30:00+00:00",
+      "timestampLocal": "2024-10-22T19:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.111111
+    },
+    {
+      "timestampUtc": "2024-10-23T02:45:00+00:00",
+      "timestampLocal": "2024-10-22T19:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 13.111111
+    },
+    {
+      "timestampUtc": "2024-10-23T03:00:00+00:00",
+      "timestampLocal": "2024-10-22T20:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 11.444444
+    },
+    {
+      "timestampUtc": "2024-10-23T03:15:00+00:00",
+      "timestampLocal": "2024-10-22T20:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.444444
+    },
+    {
+      "timestampUtc": "2024-10-23T03:30:00+00:00",
+      "timestampLocal": "2024-10-22T20:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 11.444444
+    },
+    {
+      "timestampUtc": "2024-10-23T03:45:00+00:00",
+      "timestampLocal": "2024-10-22T20:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 11.444444
+    },
+    {
+      "timestampUtc": "2024-10-23T04:00:00+00:00",
+      "timestampLocal": "2024-10-22T21:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.722222
+    },
+    {
+      "timestampUtc": "2024-10-23T04:15:00+00:00",
+      "timestampLocal": "2024-10-22T21:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.722222
+    },
+    {
+      "timestampUtc": "2024-10-23T04:30:00+00:00",
+      "timestampLocal": "2024-10-22T21:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.722222
+    },
+    {
+      "timestampUtc": "2024-10-23T04:45:00+00:00",
+      "timestampLocal": "2024-10-22T21:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.722222
+    },
+    {
+      "timestampUtc": "2024-10-23T05:00:00+00:00",
+      "timestampLocal": "2024-10-22T22:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T05:15:00+00:00",
+      "timestampLocal": "2024-10-22T22:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 10.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T05:30:00+00:00",
+      "timestampLocal": "2024-10-22T22:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T05:45:00+00:00",
+      "timestampLocal": "2024-10-22T22:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 10.166667
+    },
+    {
+      "timestampUtc": "2024-10-23T06:00:00+00:00",
+      "timestampLocal": "2024-10-22T23:00:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.555556
+    },
+    {
+      "timestampUtc": "2024-10-23T06:15:00+00:00",
+      "timestampLocal": "2024-10-22T23:15:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.555556
+    },
+    {
+      "timestampUtc": "2024-10-23T06:30:00+00:00",
+      "timestampLocal": "2024-10-22T23:30:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": null,
+      "temperatureC": 9.555556
+    },
+    {
+      "timestampUtc": "2024-10-23T06:45:00+00:00",
+      "timestampLocal": "2024-10-22T23:45:00-07:00",
+      "acPowerKw": 0.0,
+      "irradianceWm2": 0.0,
+      "temperatureC": 9.555556
+    }
+  ]
+}

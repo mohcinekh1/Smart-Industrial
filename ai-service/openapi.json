@@ -1,0 +1,607 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SIIP — inférence photovoltaïque interne",
+    "version": "0.2.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pv/laboratory": {
+      "get": {
+        "summary": "Evidence",
+        "operationId": "evidence_v1_pv_laboratory_get",
+        "parameters": [
+          {
+            "name": "X-SIIP-AI-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Siip-Ai-Key"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pv/classification/predict": {
+      "post": {
+        "summary": "Classify",
+        "operationId": "classify_v1_pv_classification_predict_post",
+        "parameters": [
+          {
+            "name": "X-SIIP-AI-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Siip-Ai-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClassificationInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pv/forecast/predict": {
+      "post": {
+        "summary": "Forecast",
+        "operationId": "forecast_v1_pv_forecast_predict_post",
+        "parameters": [
+          {
+            "name": "X-SIIP-AI-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Siip-Ai-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalysisInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pv/anomaly/predict": {
+      "post": {
+        "summary": "Predict",
+        "operationId": "predict_v1_pv_anomaly_predict_post",
+        "parameters": [
+          {
+            "name": "X-SIIP-AI-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Siip-Ai-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalysisInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/ScoredResult"
+                    },
+                    {
+                      "$ref": "#/components/schemas/AbstainedResult"
+                    }
+                  ],
+                  "title": "Response Predict V1 Pv Anomaly Predict Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AbstainedResult": {
+        "properties": {
+          "correlation_id": {
+            "type": "string",
+            "title": "Correlation Id"
+          },
+          "model_id": {
+            "type": "string",
+            "const": "pvdaq2107-model1-v2",
+            "title": "Model Id"
+          },
+          "model_sha256": {
+            "type": "string",
+            "title": "Model Sha256"
+          },
+          "scientific_status": {
+            "type": "string",
+            "const": "OFFLINE_CANDIDATE_NOT_OPERATIONALLY_VALIDATED",
+            "title": "Scientific Status"
+          },
+          "status": {
+            "type": "string",
+            "const": "ABSTAINED",
+            "title": "Status"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          },
+          "is_anomaly": {
+            "type": "null",
+            "title": "Is Anomaly"
+          }
+        },
+        "type": "object",
+        "required": [
+          "correlation_id",
+          "model_id",
+          "model_sha256",
+          "scientific_status",
+          "status",
+          "reason",
+          "is_anomaly"
+        ],
+        "title": "AbstainedResult"
+      },
+      "AnalysisInput": {
+        "properties": {
+          "system_id": {
+            "type": "integer",
+            "const": 2107,
+            "title": "System Id"
+          },
+          "units": {
+            "$ref": "#/components/schemas/Units"
+          },
+          "observations": {
+            "items": {
+              "$ref": "#/components/schemas/Observation"
+            },
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Observations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "system_id",
+          "units",
+          "observations"
+        ],
+        "title": "AnalysisInput"
+      },
+      "ClassificationInput": {
+        "properties": {
+          "minute": {
+            "type": "string",
+            "maxLength": 25,
+            "minLength": 25,
+            "pattern": "^2022-\\d{2}-\\d{2}T\\d{2}:\\d{2}:00\\+04:00$",
+            "title": "Minute"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "minute"
+        ],
+        "title": "ClassificationInput"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Observation": {
+        "properties": {
+          "dataset_id": {
+            "type": "string",
+            "const": "pvdaq-2107-meter-2024-v1",
+            "title": "Dataset Id"
+          },
+          "system_id": {
+            "type": "string",
+            "const": "2107",
+            "title": "System Id"
+          },
+          "interval_start_utc": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Interval Start Utc"
+          },
+          "interval_start_local": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Interval Start Local"
+          },
+          "ac_power_kw": {
+            "type": "string",
+            "maxLength": 48,
+            "title": "Ac Power Kw"
+          },
+          "poa_irradiance_w_m2": {
+            "type": "string",
+            "maxLength": 48,
+            "title": "Poa Irradiance W M2"
+          },
+          "ambient_temperature_c": {
+            "type": "string",
+            "maxLength": 48,
+            "title": "Ambient Temperature C"
+          },
+          "poa_samples": {
+            "type": "string",
+            "enum": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "title": "Poa Samples"
+          },
+          "missing_fields": {
+            "type": "string",
+            "maxLength": 128,
+            "title": "Missing Fields"
+          },
+          "measurement_complete": {
+            "type": "string",
+            "enum": [
+              "0",
+              "1"
+            ],
+            "title": "Measurement Complete"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "dataset_id",
+          "system_id",
+          "interval_start_utc",
+          "interval_start_local",
+          "ac_power_kw",
+          "poa_irradiance_w_m2",
+          "ambient_temperature_c",
+          "poa_samples",
+          "missing_fields",
+          "measurement_complete"
+        ],
+        "title": "Observation"
+      },
+      "ScoredResult": {
+        "properties": {
+          "correlation_id": {
+            "type": "string",
+            "title": "Correlation Id"
+          },
+          "model_id": {
+            "type": "string",
+            "const": "pvdaq2107-model1-v2",
+            "title": "Model Id"
+          },
+          "model_sha256": {
+            "type": "string",
+            "title": "Model Sha256"
+          },
+          "scientific_status": {
+            "type": "string",
+            "const": "OFFLINE_CANDIDATE_NOT_OPERATIONALLY_VALIDATED",
+            "title": "Scientific Status"
+          },
+          "status": {
+            "type": "string",
+            "const": "SCORED",
+            "title": "Status"
+          },
+          "source_kind": {
+            "type": "string",
+            "const": "PUBLIC_DATASET",
+            "title": "Source Kind"
+          },
+          "generation_method": {
+            "type": "string",
+            "const": "DATASET_REPLAY",
+            "title": "Generation Method"
+          },
+          "window_start_utc": {
+            "type": "string",
+            "title": "Window Start Utc"
+          },
+          "window_end_exclusive_utc": {
+            "type": "string",
+            "title": "Window End Exclusive Utc"
+          },
+          "observed_power_kw": {
+            "type": "number",
+            "title": "Observed Power Kw"
+          },
+          "expected_power_kw": {
+            "type": "number",
+            "title": "Expected Power Kw"
+          },
+          "relative_power_deficit": {
+            "type": "number",
+            "title": "Relative Power Deficit"
+          },
+          "mean_relative_power_deficit": {
+            "type": "number",
+            "title": "Mean Relative Power Deficit"
+          },
+          "score": {
+            "type": "number",
+            "title": "Score"
+          },
+          "score_method": {
+            "type": "string",
+            "const": "negative_score_samples",
+            "title": "Score Method"
+          },
+          "score_threshold": {
+            "type": "number",
+            "title": "Score Threshold"
+          },
+          "is_anomaly": {
+            "type": "boolean",
+            "title": "Is Anomaly"
+          },
+          "signal": {
+            "type": "string",
+            "enum": [
+              "UNDERPERFORMANCE_TO_REVIEW",
+              "NO_SIGNAL"
+            ],
+            "title": "Signal"
+          },
+          "baseline_flag": {
+            "type": "boolean",
+            "title": "Baseline Flag"
+          }
+        },
+        "type": "object",
+        "required": [
+          "correlation_id",
+          "model_id",
+          "model_sha256",
+          "scientific_status",
+          "status",
+          "source_kind",
+          "generation_method",
+          "window_start_utc",
+          "window_end_exclusive_utc",
+          "observed_power_kw",
+          "expected_power_kw",
+          "relative_power_deficit",
+          "mean_relative_power_deficit",
+          "score",
+          "score_method",
+          "score_threshold",
+          "is_anomaly",
+          "signal",
+          "baseline_flag"
+        ],
+        "title": "ScoredResult"
+      },
+      "Units": {
+        "properties": {
+          "ac_power_kw": {
+            "type": "string",
+            "const": "kW",
+            "title": "Ac Power Kw"
+          },
+          "poa_irradiance_w_m2": {
+            "type": "string",
+            "const": "W/m2",
+            "title": "Poa Irradiance W M2"
+          },
+          "ambient_temperature_c": {
+            "type": "string",
+            "const": "degC",
+            "title": "Ambient Temperature C"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ac_power_kw",
+          "poa_irradiance_w_m2",
+          "ambient_temperature_c"
+        ],
+        "title": "Units"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

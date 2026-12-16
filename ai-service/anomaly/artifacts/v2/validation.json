@@ -1,0 +1,254 @@
+{
+  "model_id": "pvdaq2107-model1-v2",
+  "status": "OFFLINE_CANDIDATE_NOT_OPERATIONALLY_VALIDATED",
+  "protocol": {
+    "protocol_id": "pvdaq2107-anomaly-v2-development-only",
+    "dataset_id": "pvdaq-2107-meter-2024-v1",
+    "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+    "reference_candidates": [
+      "irradiance_proportional",
+      "weather_median",
+      "weather_calendar_median"
+    ],
+    "selection_metric": "pooled_positive_power_MAE_on_expanding_train_folds",
+    "folds": [
+      {
+        "train_end": "2024-03-01",
+        "validation_end": "2024-05-01"
+      },
+      {
+        "train_end": "2024-05-01",
+        "validation_end": "2024-07-01"
+      },
+      {
+        "train_end": "2024-07-01",
+        "validation_end": "2024-08-01"
+      }
+    ],
+    "reference_fit_end_exclusive": "2024-08-01",
+    "threshold_fit_start": "2024-08-01",
+    "threshold_fit_end_exclusive": "2024-09-01",
+    "validation_start": "2024-09-01",
+    "validation_end_exclusive": "2024-10-01",
+    "calendar_clock": "fixed_UTC_minus_8_not_true_solar_time",
+    "detector_trees": 200,
+    "random_seed": 2107,
+    "normal_proxy_tail_quantile": 0.025,
+    "score_quantile": 0.99,
+    "window_intervals": 4,
+    "interval_minutes": 15,
+    "minimum_irradiance_w_m2": 100,
+    "out_of_domain_policy": "abstain_outside_training_weather_min_max",
+    "baseline_detector": "mean_positive_deficit_matched_to_august_review_count",
+    "no_incident_labels": true,
+    "final_independent_test": "not_available_not_executed",
+    "previously_consulted_october_2024": "excluded_from_this_run",
+    "promotion_policy": "offline_candidate_only_requires_independent_validation"
+  },
+  "protocol_sha256": "a156ccb2f1bcd1f6898855a4a6b9b4f515e14bb0023a482b0cf807dd4f810790",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "splits_sha256": "70e42fec7fef5b2319a861cb245003a982cd367fdaf79fc09fa9adc33e1a6ca8",
+  "input_contract_sha256": "4c94e328a1832158f1486a0c8de56de780152e6e27aecea6f3430c970af9f34f",
+  "reference_selection": {
+    "selected": "weather_calendar_median",
+    "comparison": {
+      "irradiance_proportional": {
+        "folds": [
+          {
+            "train_end_exclusive": "2024-03-01",
+            "validation_end_exclusive": "2024-05-01",
+            "last_fit_timestamp_utc": "2024-03-01T00:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-03-01T16:00:00+00:00",
+            "n": 2351,
+            "mae_kw": 52.544873115586554,
+            "bias_kw_expected_minus_observed": 6.998361858450002,
+            "p95_absolute_error_kw": 122.4479855921526
+          },
+          {
+            "train_end_exclusive": "2024-05-01",
+            "validation_end_exclusive": "2024-07-01",
+            "last_fit_timestamp_utc": "2024-05-01T01:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-05-01T14:45:00+00:00",
+            "n": 2726,
+            "mae_kw": 56.925022514624544,
+            "bias_kw_expected_minus_observed": 27.649195590233354,
+            "p95_absolute_error_kw": 124.00822300996776
+          },
+          {
+            "train_end_exclusive": "2024-07-01",
+            "validation_end_exclusive": "2024-08-01",
+            "last_fit_timestamp_utc": "2024-07-01T01:45:00+00:00",
+            "first_validation_timestamp_utc": "2024-07-01T14:45:00+00:00",
+            "n": 1383,
+            "mae_kw": 48.04455234190336,
+            "bias_kw_expected_minus_observed": 20.376740833104634,
+            "p95_absolute_error_kw": 83.03226513627699
+          }
+        ],
+        "n": 6460,
+        "pooled_mae_kw": 53.4297560307218
+      },
+      "weather_median": {
+        "folds": [
+          {
+            "train_end_exclusive": "2024-03-01",
+            "validation_end_exclusive": "2024-05-01",
+            "last_fit_timestamp_utc": "2024-03-01T00:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-03-01T16:00:00+00:00",
+            "n": 2351,
+            "mae_kw": 40.73622383570096,
+            "bias_kw_expected_minus_observed": -17.349675330747147,
+            "p95_absolute_error_kw": 118.12810501935272
+          },
+          {
+            "train_end_exclusive": "2024-05-01",
+            "validation_end_exclusive": "2024-07-01",
+            "last_fit_timestamp_utc": "2024-05-01T01:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-05-01T14:45:00+00:00",
+            "n": 2726,
+            "mae_kw": 39.484741047857796,
+            "bias_kw_expected_minus_observed": -11.224702599643484,
+            "p95_absolute_error_kw": 100.66800599135843
+          },
+          {
+            "train_end_exclusive": "2024-07-01",
+            "validation_end_exclusive": "2024-08-01",
+            "last_fit_timestamp_utc": "2024-07-01T01:45:00+00:00",
+            "first_validation_timestamp_utc": "2024-07-01T14:45:00+00:00",
+            "n": 1383,
+            "mae_kw": 30.05539429371117,
+            "bias_kw_expected_minus_observed": -10.16070356722037,
+            "p95_absolute_error_kw": 88.29782965391578
+          }
+        ],
+        "n": 6460,
+        "pooled_mae_kw": 37.92149793225942
+      },
+      "weather_calendar_median": {
+        "folds": [
+          {
+            "train_end_exclusive": "2024-03-01",
+            "validation_end_exclusive": "2024-05-01",
+            "last_fit_timestamp_utc": "2024-03-01T00:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-03-01T16:00:00+00:00",
+            "n": 2351,
+            "mae_kw": 26.66771534969101,
+            "bias_kw_expected_minus_observed": 1.691782677861602,
+            "p95_absolute_error_kw": 80.74030115337078
+          },
+          {
+            "train_end_exclusive": "2024-05-01",
+            "validation_end_exclusive": "2024-07-01",
+            "last_fit_timestamp_utc": "2024-05-01T01:30:00+00:00",
+            "first_validation_timestamp_utc": "2024-05-01T14:45:00+00:00",
+            "n": 2726,
+            "mae_kw": 33.3712501264142,
+            "bias_kw_expected_minus_observed": 26.04989627692992,
+            "p95_absolute_error_kw": 91.02926714669272
+          },
+          {
+            "train_end_exclusive": "2024-07-01",
+            "validation_end_exclusive": "2024-08-01",
+            "last_fit_timestamp_utc": "2024-07-01T01:45:00+00:00",
+            "first_validation_timestamp_utc": "2024-07-01T14:45:00+00:00",
+            "n": 1383,
+            "mae_kw": 12.64288610230882,
+            "bias_kw_expected_minus_observed": 1.6449968407713134,
+            "p95_absolute_error_kw": 31.315290371143877
+          }
+        ],
+        "n": 6460,
+        "pooled_mae_kw": 26.493953267990985
+      }
+    },
+    "only_january_to_july_used": true
+  },
+  "training": {
+    "reference_positive_observations": 8053,
+    "window_candidates": 7277,
+    "presumed_normal_windows": 6711,
+    "feature_bounds": {
+      "min": [
+        -0.16243736198203076,
+        -0.10605298139251586
+      ],
+      "max": [
+        0.22118565579973448,
+        0.13994673634134622
+      ]
+    },
+    "label_status": "presumed_normal_not_confirmed"
+  },
+  "calibration_august": {
+    "eligible_measurements": 1335,
+    "scored_windows": 1236,
+    "isolation_forest_flags": 22,
+    "rule_flags": 22,
+    "score_threshold": 0.7616380671842207,
+    "rule_threshold": 0.18314139941409108
+  },
+  "validation_september": {
+    "eligible_measurements": 1221,
+    "scored_windows": 1117,
+    "reference_metrics_same_observations": {
+      "irradiance_proportional": {
+        "n": 1221,
+        "mae_kw": 69.88509761947125,
+        "bias_kw_expected_minus_observed": 57.25507824837148,
+        "p95_absolute_error_kw": 139.74461538461537
+      },
+      "weather_median": {
+        "n": 1221,
+        "mae_kw": 50.78734051760215,
+        "bias_kw_expected_minus_observed": 44.65674175317812,
+        "p95_absolute_error_kw": 101.7051131314837
+      },
+      "weather_calendar_median": {
+        "n": 1221,
+        "mae_kw": 42.32481464651918,
+        "bias_kw_expected_minus_observed": 40.61385528926392,
+        "p95_absolute_error_kw": 72.48602229214112
+      }
+    },
+    "selected_reference_by_regime": {
+      "irradiance_100_to_400": {
+        "n": 290,
+        "mae_kw": 31.205524898502027,
+        "bias_kw_expected_minus_observed": 24.42863423590569,
+        "p95_absolute_error_kw": 52.23659833087713
+      },
+      "irradiance_400_to_800": {
+        "n": 443,
+        "mae_kw": 45.84437709537798,
+        "bias_kw_expected_minus_observed": 45.57315139541961,
+        "p95_absolute_error_kw": 68.18812235316042
+      },
+      "irradiance_800_and_above": {
+        "n": 488,
+        "mae_kw": 45.73757665897927,
+        "bias_kw_expected_minus_observed": 45.73013793362235,
+        "p95_absolute_error_kw": 78.90023294439459
+      },
+      "zero_observed_power": {
+        "n": 0
+      }
+    },
+    "isolation_forest_flags": 64,
+    "rule_flags": 78,
+    "common_flags": 58,
+    "reference_candidates_without_scored_window": 104
+  },
+  "test": {
+    "independent_final_test_executed": false,
+    "october_2024_measurements_selected": false,
+    "historical_test_rows_counted_by_date_only": 3072
+  },
+  "incident_precision_recall_f1": null,
+  "limitations": [
+    "Absence de labels incidents indépendants : aucun score de fiabilité de détection.",
+    "Septembre est une validation de développement sur le même site, pas une qualification industrielle.",
+    "Les bornes météo sont celles de l’apprentissage ; les entrées hors bornes imposent une abstention.",
+    "Calendrier en heure standard UTC-8, pas une estimation de la position solaire.",
+    "La puissance attendue reste une référence empirique, pas une vérité de fonctionnement sain."
+  ]
+}

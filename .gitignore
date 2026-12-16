@@ -1,0 +1,41 @@
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+
+# Dépendances et compilations
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+coverage/
+target/
+.gradle/
+
+# Fichiers locaux
+.DS_Store
+Thumbs.db
+*.log
+~$*
+/docs/architecture/environment.local.json
+/infrastructure/database/.local/
+/infrastructure/mosquitto/.local/
+/.project/
+.local/
+/outputs/
+/AGENTS.md
+*.dump
+*.bak
+
+# Les exclusions des datasets IA sont définies dans ai-service/.gitignore.
+
+/docs/data/EXECUTION_BASE.json
+/docs/data/VALIDATION*.json

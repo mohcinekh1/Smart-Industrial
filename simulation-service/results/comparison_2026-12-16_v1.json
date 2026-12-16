@@ -1,0 +1,227 @@
+{
+  "model_id": "siip-pvwatts-noct-aggregate-v1",
+  "scientific_status": "UNVALIDATED_PHYSICS_CANDIDATE",
+  "profile_sha256": "6fd522077113a68b1374ee9086c425bf873ad78023029d4310d884ea2f4c3888",
+  "reference": {
+    "model_id": "siip-pvwatts-noct-aggregate-v1",
+    "scientific_status": "UNVALIDATED_PHYSICS_CANDIDATE",
+    "input_kind": "USER_SCENARIO_NOT_SENSOR_MEASUREMENT",
+    "profile_id": "pvdaq2107-aggregate-candidate-v1",
+    "profile_sha256": "6fd522077113a68b1374ee9086c425bf873ad78023029d4310d884ea2f4c3888",
+    "pvlib_version": "0.16.1",
+    "inputs": {
+      "poa_w_m2": 800,
+      "ambient_temperature_c": 25,
+      "wind_speed_m_s": 1
+    },
+    "estimated_cell_temperature_c": 52.153563632173984,
+    "dc_power_kw": 628.8603714114586,
+    "dc_after_losses_kw": 540.8199194138543,
+    "ac_power_kw": 520.197282573904,
+    "ac_limit_kw": 662.4,
+    "inverter_clipped": false,
+    "limitations": [
+      "Profil experimental : aucune validation de fidelite sur les mesures de la centrale.",
+      "Le JSON PVDAQ indique mono-Si ; la ligne CEC indique Multi-c-Si. Correspondance du materiel a confirmer.",
+      "Les pertes, le rendement et la limite AC de fonctionnement sont des hypotheses de modele.",
+      "Le vent est une entree explicite de scenario, pas une nouvelle mesure capteur.",
+      "Equivalent agrege : repartition modules/onduleurs et contraintes MPPT non connues.",
+      "Aucun calcul de panneau individuel, ombrage partiel, bypass ou deconnexion electrique.",
+      "Temperature de cellule estimee ; pas de dynamique thermique, de derating onduleur ou de consommation nocturne.",
+      "POA utilise comme irradiance effective sans correction angulaire ni spectrale separee.",
+      "Une puissance instantanee en kW ne fournit pas une energie en kWh ni un diagnostic de panne."
+    ]
+  },
+  "scenario": {
+    "model_id": "siip-pvwatts-noct-aggregate-v1",
+    "scientific_status": "UNVALIDATED_PHYSICS_CANDIDATE",
+    "input_kind": "USER_SCENARIO_NOT_SENSOR_MEASUREMENT",
+    "profile_id": "pvdaq2107-aggregate-candidate-v1",
+    "profile_sha256": "6fd522077113a68b1374ee9086c425bf873ad78023029d4310d884ea2f4c3888",
+    "pvlib_version": "0.16.1",
+    "inputs": {
+      "poa_w_m2": 600,
+      "ambient_temperature_c": 35,
+      "wind_speed_m_s": 1
+    },
+    "estimated_cell_temperature_c": 55.36517272413049,
+    "dc_power_kw": 464.0715215236815,
+    "dc_after_losses_kw": 399.1015085103661,
+    "ac_power_kw": 384.1430510681025,
+    "ac_limit_kw": 662.4,
+    "inverter_clipped": false,
+    "limitations": [
+      "Profil experimental : aucune validation de fidelite sur les mesures de la centrale.",
+      "Le JSON PVDAQ indique mono-Si ; la ligne CEC indique Multi-c-Si. Correspondance du materiel a confirmer.",
+      "Les pertes, le rendement et la limite AC de fonctionnement sont des hypotheses de modele.",
+      "Le vent est une entree explicite de scenario, pas une nouvelle mesure capteur.",
+      "Equivalent agrege : repartition modules/onduleurs et contraintes MPPT non connues.",
+      "Aucun calcul de panneau individuel, ombrage partiel, bypass ou deconnexion electrique.",
+      "Temperature de cellule estimee ; pas de dynamique thermique, de derating onduleur ou de consommation nocturne.",
+      "POA utilise comme irradiance effective sans correction angulaire ni spectrale separee.",
+      "Une puissance instantanee en kW ne fournit pas une energie en kWh ni un diagnostic de panne."
+    ]
+  },
+  "delta_ac_kw": -136.05423150580145,
+  "delta_ac_percent": -26.154352601115775,
+  "delta_definition": "scenario_minus_reference",
+  "changed_inputs": [
+    "poa_w_m2",
+    "ambient_temperature_c"
+  ],
+  "energy_kwh": null,
+  "energy_note": "Puissance instantanee uniquement ; aucune duree ni serie temporelle fournie.",
+  "calculated_at_utc": "2026-12-16T15:12:23.952544+00:00",
+  "scenario_file_sha256": "16828e5fea678b9b654ac46347108191c0616d9b3a16c3134653e33ade60587d",
+  "profile_snapshot": {
+    "profile_id": "pvdaq2107-aggregate-candidate-v1",
+    "schema_version": 1,
+    "scientific_status": "UNVALIDATED_PHYSICS_CANDIDATE",
+    "physical_scope": "AGGREGATE_EQUIVALENT_AT_SITE_AC",
+    "system_id": 2107,
+    "pvlib_version": "0.16.1",
+    "parameters": {
+      "dc_nameplate_w": 892800.0,
+      "ac_nameplate_w": 662400.0,
+      "gamma_pdc_per_c": -0.00440233673,
+      "temp_ref_c": 25.0,
+      "noct_c": 46.49,
+      "module_efficiency": 0.15827411686519094,
+      "transmittance_absorptance": 0.9,
+      "array_height_class": 1,
+      "mount_standoff_inches": 4.0,
+      "dc_loss_fraction": 0.14,
+      "inverter_nominal_efficiency": 0.96,
+      "inverter_reference_efficiency": 0.9637
+    },
+    "parameter_provenance": {
+      "dc_nameplate_w": {
+        "unit": "W DC",
+        "status": "DERIVED_CANDIDATE",
+        "source": "https://raw.githubusercontent.com/NatLabRockies/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+        "note": "Quantite PVDAQ x STC CEC. 892.8 kW contre 893 kW arrondis dans le JSON systeme ; pas de degradation estimee."
+      },
+      "ac_nameplate_w": {
+        "unit": "W AC",
+        "status": "OPERATING_LIMIT_ASSUMPTION",
+        "source": "https://www.fimer.com/sites/default/files/FIMER_TRIO-20.0_27.6-TL-OUTD-US_Quick%20Installation%20Guide_EN_RevB.pdf",
+        "note": "Equivalent agrege au nominal de la famille produit. La limite effective du site et la variante regionale restent a confirmer. Maximum famille 30000 W par appareil, conditionnel."
+      },
+      "gamma_pdc_per_c": {
+        "unit": "1/degC",
+        "status": "CEC_CANDIDATE",
+        "source": "https://raw.githubusercontent.com/NatLabRockies/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+        "note": "Coefficient CEC en %/degC divise par 100. Conflit de technologie non resolu."
+      },
+      "temp_ref_c": {
+        "unit": "degC cell",
+        "status": "MODEL_CONVENTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.pvsystem.pvwatts_dc.html",
+        "note": "Reference du modele PVWatts DC."
+      },
+      "noct_c": {
+        "unit": "degC cell",
+        "status": "CEC_CANDIDATE",
+        "source": "https://raw.githubusercontent.com/NatLabRockies/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+        "note": "NOCT du catalogue ; aucune temperature de cellule mesuree sur le site."
+      },
+      "module_efficiency": {
+        "unit": "fraction",
+        "status": "DERIVED_CEC_CANDIDATE",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.temperature.noct_sam.html",
+        "note": "Vmp x Imp / (aire x 1000), selon la definition du modele thermique."
+      },
+      "transmittance_absorptance": {
+        "unit": "fraction",
+        "status": "MODEL_DEFAULT_ASSUMPTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.temperature.noct_sam.html",
+        "note": "Valeur par defaut pvlib, non mesuree sur PVDAQ."
+      },
+      "array_height_class": {
+        "unit": "class",
+        "status": "MODEL_GEOMETRY_ASSUMPTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.temperature.noct_sam.html",
+        "note": "Classe inferieure a un etage ; hauteur et hauteur de mesure du vent a confirmer."
+      },
+      "mount_standoff_inches": {
+        "unit": "inch",
+        "status": "MODEL_CONVENTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.temperature.noct_sam.html",
+        "note": "Valeur par defaut recommandee pour une installation au sol, sans reconstitution du cablage."
+      },
+      "dc_loss_fraction": {
+        "unit": "fraction",
+        "status": "MODEL_DEFAULT_ASSUMPTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.modelchain.ModelChain.with_pvwatts.html",
+        "note": "Forfait de pertes de reference PVWatts, non calibre et non mesure pour ce site."
+      },
+      "inverter_nominal_efficiency": {
+        "unit": "fraction",
+        "status": "MODEL_DEFAULT_ASSUMPTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.inverter.pvwatts.html",
+        "note": "Defaut du modele PVWatts ; pas le rendement mesure ni la courbe ABB."
+      },
+      "inverter_reference_efficiency": {
+        "unit": "fraction",
+        "status": "MODEL_CONVENTION",
+        "source": "https://pvlib-python.readthedocs.io/en/v0.16.1/reference/generated/pvlib.inverter.pvwatts.html",
+        "note": "Constante de reference de la courbe PVWatts."
+      }
+    },
+    "hardware": {
+      "module_model": "Hyundai HiS-M310TI",
+      "module_count": 2880,
+      "inverter_model": "ABB TRIO-27.6-TL-OUTD-S1B",
+      "inverter_count": 24,
+      "site_nameplate_dc_kw": 893.0,
+      "module_sum_dc_kw": 892.8,
+      "candidate_ac_nominal_kw": 662.4,
+      "product_family_maximum_ac_kw_not_confirmed_for_site": 720.0,
+      "tilt_deg": 25.0,
+      "azimuth_deg": 180.0
+    },
+    "source_files": {
+      "pvdaq_metadata": {
+        "path": "ai-service/anomaly/data/raw/2107_system_metadata.json",
+        "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5"
+      },
+      "cec_record": {
+        "path": "references/cec_his_m310ti.json",
+        "sha256": "fbd70d7152d151aeb99fc47714980c26cf39b60992a0c64ec4a2fc0ee6fa19ed",
+        "upstream_csv_sha256": "a28cf8956a839ed98bb941809b439e4907f5b4c237bd9299bc123fb502c29aff"
+      }
+    },
+    "input_scope": {
+      "poa_w_m2": [
+        0,
+        1400
+      ],
+      "ambient_temperature_c": [
+        -25,
+        45
+      ],
+      "wind_speed_m_s": [
+        0,
+        50
+      ],
+      "scope_status": "CONSERVATIVE_SOFTWARE_GUARDS_NOT_FIELD_VALIDATED",
+      "wind_note": "Vent de scenario explicite ; hauteur de reference coherente avec NOCT-SAM a qualifier."
+    },
+    "limitations": [
+      "Profil experimental : aucune validation de fidelite sur les mesures de la centrale.",
+      "Le JSON PVDAQ indique mono-Si ; la ligne CEC indique Multi-c-Si. Correspondance du materiel a confirmer.",
+      "Les pertes, le rendement et la limite AC de fonctionnement sont des hypotheses de modele.",
+      "Le vent est une entree explicite de scenario, pas une nouvelle mesure capteur.",
+      "Equivalent agrege : repartition modules/onduleurs et contraintes MPPT non connues.",
+      "Aucun calcul de panneau individuel, ombrage partiel, bypass ou deconnexion electrique.",
+      "Temperature de cellule estimee ; pas de dynamique thermique, de derating onduleur ou de consommation nocturne.",
+      "POA utilise comme irradiance effective sans correction angulaire ni spectrale separee.",
+      "Une puissance instantanee en kW ne fournit pas une energie en kWh ni un diagnostic de panne."
+    ],
+    "unsupported_scenarios": [
+      "PARTIAL_PANEL_SHADING",
+      "PANEL_DISCONNECTION",
+      "STRING_OR_MPPT_FAULT"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "dataset_id": "pvdaq-2107-meter-2024-v1",
+  "source_kind": "PUBLIC_DATASET",
+  "manifest_sha256": "04216dd9bfccbb62414abce8d1a168a791a778ef29bbb83a31fdd5bd002dfdc6",
+  "timezone": "America/Los_Angeles",
+  "tzdata_version": "2026.6",
+  "first_interval_utc": "2024-01-01T08:15:00+00:00",
+  "end_exclusive_utc": "2024-11-02T07:00:00+00:00",
+  "interval_minutes": 15,
+  "poa_samples_required": 3,
+  "raw_rows": {
+    "ac_power": 32155,
+    "irradiance": 73077,
+    "temperature": 32132
+  },
+  "intervals": 29371,
+  "complete_intervals": 19817,
+  "missing_intervals_by_field": {
+    "ac_power_kw": 0,
+    "poa_irradiance_w_m2": 9528,
+    "ambient_temperature_c": 36
+  },
+  "months_local": {
+    "2024-01": {
+      "intervals": 2975,
+      "complete_intervals": 1754
+    },
+    "2024-02": {
+      "intervals": 2784,
+      "complete_intervals": 1732
+    },
+    "2024-03": {
+      "intervals": 2972,
+      "complete_intervals": 1947
+    },
+    "2024-04": {
+      "intervals": 2880,
+      "complete_intervals": 1975
+    },
+    "2024-05": {
+      "intervals": 2976,
+      "complete_intervals": 2173
+    },
+    "2024-06": {
+      "intervals": 2880,
+      "complete_intervals": 2146
+    },
+    "2024-07": {
+      "intervals": 2976,
+      "complete_intervals": 2207
+    },
+    "2024-08": {
+      "intervals": 2976,
+      "complete_intervals": 2121
+    },
+    "2024-09": {
+      "intervals": 2880,
+      "complete_intervals": 1940
+    },
+    "2024-10": {
+      "intervals": 2976,
+      "complete_intervals": 1765
+    },
+    "2024-11": {
+      "intervals": 96,
+      "complete_intervals": 57
+    }
+  },
+  "dataset_file": "pvdaq2107_2024_15min.csv",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527"
+}

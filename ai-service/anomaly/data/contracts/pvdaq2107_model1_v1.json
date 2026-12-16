@@ -1,0 +1,25 @@
+{
+  "contract_id": "pvdaq2107-model1-input-v1",
+  "dataset_id": "pvdaq-2107-meter-2024-v1",
+  "system_id": 2107,
+  "scope": "site_ac_meter",
+  "source_kind": "PUBLIC_DATASET",
+  "generation_method": "DATASET_REPLAY",
+  "timezone": "America/Los_Angeles",
+  "timestamp_alignment": "left",
+  "interval_minutes": 15,
+  "measurement_units": {
+    "ac_power_kw": "kW",
+    "poa_irradiance_w_m2": "W/m2",
+    "ambient_temperature_c": "degC"
+  },
+  "poa_samples_required": 3,
+  "minimum_irradiance_w_m2": 100,
+  "minimum_power_kw": 0,
+  "window_intervals": 4,
+  "missing_policy": "abstain_without_imputation",
+  "zero_power_policy": "valid_observation_excluded_from_reference_fit_and_detector_training",
+  "detector_features": ["relative_power_deficit", "mean_relative_power_deficit"],
+  "expected_power_policy": "requires_separately_approved_reference_strictly_positive",
+  "operating_status": "OFFLINE_DATA_QUALIFICATION_ONLY"
+}

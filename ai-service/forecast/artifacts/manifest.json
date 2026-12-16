@@ -1,0 +1,17 @@
+{
+  "sha256": "12a4c56215a7a5f081be498d2ca03bc03df855e7176f3f147124f61e0b1c9cea",
+  "runtime_sha256": "117c35cbfbcc3d9f87f8119fa2b39fca748b83643633762b4d5680a15d2ca8d8",
+  "protocol_sha256": "f6e9324d62219931b94beed376cf280165651521be42ff017b14d1fd6cdb1b87",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "python": "3.13.3",
+  "versions": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "evaluation_sha256": "9537c4e8bfc803a835dfefb8ea6aa707bdf328c0bbff56f82ade798396568a63",
+  "report_sha256": "14412d359f3e04713994e5c63ef8569a154d0f0119c683d5653207eda269e8a8",
+  "training_code_sha256": "27ebe20ad68fa232f714ccdc9073791f91b40eceeff0453794b499425e5d772e"
+}

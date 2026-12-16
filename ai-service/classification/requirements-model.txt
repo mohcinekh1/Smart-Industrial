@@ -1,0 +1,4 @@
+# Windows x64, Python 3.13. Reuse the pinned scientific stack of Model 1.
+-r ../anomaly/requirements-model.txt
+-r ../anomaly/requirements-visualization.txt
+xgboost==3.4.1 --hash=sha256:2d30fa513673101f542fdcbd18f30c8f96c064046f798635ac08663e9969f81b

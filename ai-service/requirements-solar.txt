@@ -1,0 +1,4 @@
+# Environnement reproductible des trois modèles et du service interne.
+-r anomaly/requirements.txt
+-r classification/requirements-model.txt
+-r requirements-inference.txt

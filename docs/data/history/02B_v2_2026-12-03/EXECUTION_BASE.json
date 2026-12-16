@@ -1,0 +1,69 @@
+{
+  "stage": "02B",
+  "status": "VERIFIED",
+  "checked_at_utc": "2026-12-03T12:56:17.792562+00:00",
+  "database": "siip",
+  "host": "127.0.0.1",
+  "newly_applied": [],
+  "postgresql": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "timescaledb": "2.32.2",
+  "table_count": 18,
+  "column_count": 159,
+  "foreign_key_count": 29,
+  "hypertables": [
+    [
+      "siip",
+      "sensor_measurement",
+      1
+    ]
+  ],
+  "migration_history": [
+    [
+      1,
+      "V001__p0_schema.sql",
+      "1163ab5009287752b48b0f65c86a8127fbeace1c5b1074f3aeb4cb98c39f51f8"
+    ],
+    [
+      2,
+      "V002__integrity_guards.sql",
+      "10e94cdaf120bbb3fdd6983ae5adbab572bdf9a8eed05d4eae6ed8125f53cce3"
+    ],
+    [
+      3,
+      "V003__reference_catalogues.sql",
+      "1563be8c34f5a1fb65083106f1046d23e6be812b2473a24a9ff122e10455dfd8"
+    ],
+    [
+      4,
+      "V004__transactional_admission.sql",
+      "3acf8d8762fd85d23b3181fb6d401e74deaffdc986ddaceb1f8507a0383f8c0e"
+    ],
+    [
+      5,
+      "V005__receipt_point_links.sql",
+      "ac377fd62ccedb3e6d0db57a1d4f463fedf6924d79c44b45b8ce01bcce5425ee"
+    ]
+  ],
+  "domains": [
+    [
+      "SOLAR_PV",
+      true
+    ],
+    [
+      "WIND",
+      false
+    ]
+  ],
+  "users": 0,
+  "installations": 0,
+  "measurements": 0,
+  "migration_rerun": "NO_CHANGES",
+  "compose_image": "timescale/timescaledb:2.32.2-pg17@sha256:844aeb5302947ea03687b2d36e385632095b1aaf5c13ecea5380b25856ea33bc",
+  "source_files_sha256": {
+    "backup.py": "b95ab45e8b59d74492768b80be051cb2043e4ee25fee7c8c477dce30b4e2e469",
+    "db.py": "eb051f1277f7d7044836d5046d4d6f335db506f457d749f0d7d4e3863a96cdd7",
+    "status.py": "cf53b4f72b6c397ede22c50790c00ac5e6a6efde05e557178b41e75871f0020d",
+    "validate.py": "fbc2cd9ee8fd505d5eb8279366e950d11c868af7c1c07069c291d01136512de0"
+  },
+  "requirements_sha256": "d0e3e16102e5d44fd734801146977073a4ab6d264bf2e90bb30c73c9824d1f6b"
+}

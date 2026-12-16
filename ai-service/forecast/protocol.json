@@ -1,0 +1,18 @@
+{
+  "model_id": "pvdaq2107-forecast-v1",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "objective": "Predict mean AC power during the next 15-minute interval, issued at the end of the last measured interval",
+  "scope": "PVDAQ 2107 site AC meter; same-site retrospective experiment",
+  "history_intervals": 4,
+  "horizon_minutes": 15,
+  "train_end_exclusive": "2024-08-01",
+  "validation_end_exclusive": "2024-09-01",
+  "evaluation_end_exclusive": "2024-10-01",
+  "split_basis": "site-local target date; all input rows must belong to the same partition as the target",
+  "selection": "Lowest August MAE among persistence, linear ramp, ridge alpha 10, histogram gradient boosting with 150 iterations and 7 leaves; no September tuning",
+  "baselines": ["persistence", "linear_ramp"],
+  "no_future_weather": true,
+  "independent_site_test": false,
+  "previously_seen_data": "2024 data were explored for Model 1; September is a temporal holdout for this fixed forecast experiment, not a previously unseen industrial qualification",
+  "promotion": "experimental; no deployment reliability claim"
+}

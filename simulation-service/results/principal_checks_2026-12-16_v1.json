@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "scope": "NUMERICAL_ENGINE_CHECKS_ONLY",
+  "command": "simulation-service/.venv/Scripts/python.exe -m unittest discover -s simulation-service/tests -p test_principal.py -v",
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "fidelity_validated": false,
+  "historical_evaluation_performed": false,
+  "application_integration_performed": false,
+  "database_writes_performed": false,
+  "ml_training_performed": false,
+  "pvlib_version": "0.16.1",
+  "profile_sha256": "6fd522077113a68b1374ee9086c425bf873ad78023029d4310d884ea2f4c3888",
+  "files": {
+    "engine.py": "76b08a056fa03a8e27a9390d7dd27e1ff2a621f6d16b138a2ffa5fdafbf0f1a6",
+    "prepare_parameters.py": "fa3d279c95f8d87b78f41662258c5ab79fa83b8730b3ef9ea896dd1d06f06f0e",
+    "requirements.txt": "ef99f1b8955b951895cbab95fecd610f1b72371bbf386c8f9078555435e32b4d",
+    "config/pvdaq2107_candidate_v1.json": "6fd522077113a68b1374ee9086c425bf873ad78023029d4310d884ea2f4c3888",
+    "results/comparison_2026-12-16_v1.json": "6dd6d11318686d9bfb1ba07f52f545fcd401f0c9471bf85ec6f2137d0a9572cc"
+  }
+}

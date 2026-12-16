@@ -1,0 +1,2 @@
+# Environment independent of the three ML models. Exact resolved versions in requirements.txt.
+pvlib==0.16.1

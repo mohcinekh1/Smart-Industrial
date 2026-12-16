@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "f869c24e2eb2fca288beb5aa187dd53ac782c67b6c9db2dbad16d7917f8ab10b",
+  "input_sha256": {
+    "inverter": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883",
+    "weather": "dae7faccb40473ab00108a7d2a55ab379523c10811a66e93c5b3adcc6f940f2c"
+  },
+  "partitions": {
+    "train": {
+      "insufficient_data": 14,
+      "low_irradiance": 642,
+      "eligible": 4693,
+      "class_0": 2281,
+      "class_1": 2412,
+      "label_missing_or_mixed": 4,
+      "sha256": "15186837f9694b79bfdd7350f0eaf266438593b6a49abda1820688563f0c7ce2"
+    },
+    "validation": {
+      "low_irradiance": 652,
+      "eligible": 5231,
+      "class_0": 1079,
+      "insufficient_data": 60,
+      "class_1": 4152,
+      "label_missing_or_mixed": 1,
+      "sha256": "fd2dbbb92fa5db4d5404e5b3d7bdf62e34e00539b5d0c695e8c3007a94fa92a9"
+    }
+  }
+}

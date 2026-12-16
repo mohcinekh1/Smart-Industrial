@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "model_id": "siip-cec-panel-workshop-v1",
+  "profile_id": "pedagogical-9panels-v1",
+  "scientific_status": "UNVALIDATED_PHYSICS_CANDIDATE",
+  "physical_scope": "PEDAGOGICAL_NINE_PANEL_ARRAY_NOT_PVDAQ",
+  "pvlib_version": "0.16.1",
+  "module_reference_sha256": "59eef26f2eee7b21eed92ab22957995f46bb7ee110c801571a5d9d41e02aa879",
+  "topology": {
+    "strings": [
+      [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      [
+        "P7",
+        "P8",
+        "P9"
+      ]
+    ],
+    "mppt": "INDEPENDENT_IDEAL_PER_STRING",
+    "disconnection": "OPEN_STRING"
+  },
+  "parameters": {
+    "ac_nameplate_w": 3000,
+    "bypass_forward_drop_v": 0.5,
+    "dc_loss_fraction": 0,
+    "inverter_nominal_efficiency": 0.96,
+    "inverter_reference_efficiency": 0.9637,
+    "transmittance_absorptance": 0.9,
+    "array_height_class": 1,
+    "mount_standoff_inches": 4
+  },
+  "provenance": {
+    "module": "Catalogue CEC/SAM, enregistrement complet conserve avec son empreinte. Ce choix ne confirme pas le materiel installe sur PVDAQ.",
+    "topology": "CHOIX PEDAGOGIQUE : 3 chaines de 3 modules identiques, 3 MPPT independants ideaux. Ce cablage ne provient pas de PVDAQ.",
+    "bypass": "HYPOTHESE : une diode equivalente pour chaque module entier, chute constante de 0,5 V.",
+    "inverter": "HYPOTHESE : onduleur equivalent de 3 kW AC, rendement nominal 96 %, courbe PVWatts. Aucune fenetre de tension ni limite de courant MPPT materielle.",
+    "thermal": "NOCT-SAM, T_NOCT et rendement du module CEC ; tau-alpha=0,9, hauteur classe 1 et standoff 4 pouces supposes.",
+    "losses": "Pertes de cablage DC nulles par choix pedagogique. Les pertes par diode et conversion restent calculees."
+  },
+  "limitations": [
+    "Atelier pedagogique de 9 panneaux (2,79 kWc), distinct de la centrale PVDAQ et de son profil agrege.",
+    "Ombrage = attenuation uniforme de l irradiance sur un module entier ; le pourcentage ne represente pas une surface ombragee.",
+    "Les cellules, sous-chaines, ombres geometriques, points chauds et dommages ne sont pas modelises.",
+    "Une deconnexion ouvre toute la chaine ; elle ne represente pas une commande de mise a zero par optimiseur.",
+    "MPPT ideal et independant par chaine, sans contraintes de tension de demarrage ni de courant du materiel.",
+    "Temperature NOCT estimee uniquement pour les modules en fonctionnement ; temperature a vide non modelisee.",
+    "Puissance instantanee uniquement. Aucune mesure terrain, diagnostic de panne ou energie annuelle ne peut etre deduit."
+  ]
+}

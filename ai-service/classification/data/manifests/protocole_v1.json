@@ -1,0 +1,32 @@
+{
+  "dataset": "pv-reunion-zenodo-7828879",
+  "model_version": "model2_pv_reunion_v1",
+  "classes": {"0": "normal", "1": "ombrage"},
+  "window": {"seconds": 60, "min_matched_samples": 7, "min_span_seconds": 35, "max_gap_seconds": 18, "min_gti_w_m2": 100},
+  "groups": {
+    "train": {
+      "fevrier_modules": ["2022-02-08", "2022-02-09", "2022-02-11"],
+      "fevrier_uniforme": ["2022-02-14", "2022-02-15"],
+      "fevrier_intermittent": ["2022-02-17", "2022-02-18"],
+      "fevrier_fraction": ["2022-02-24"]
+    },
+    "validation": {
+      "mars_fraction": ["2022-03-01"],
+      "mars_intermittent_1": ["2022-03-09", "2022-03-10", "2022-03-11"],
+      "mars_intermittent_2": ["2022-03-15", "2022-03-16", "2022-03-17", "2022-03-18"],
+      "mars_intermittent_3": ["2022-03-25"]
+    },
+    "test": {
+      "avril_intermittent": ["2022-04-19"],
+      "avril_fraction": ["2022-04-25", "2022-04-27"],
+      "mai_fraction_inedite": ["2022-05-10", "2022-05-16", "2022-05-19"]
+    }
+  },
+  "seed": 2107,
+  "baseline_deficit_thresholds": [0.10, 0.20, 0.30, 0.40, 0.50, 0.60],
+  "tree_depths": [2, 3, 4],
+  "xgboost_candidates": [{"max_depth": 2, "n_estimators": 100}, {"max_depth": 3, "n_estimators": 140}],
+  "tree_score_thresholds": [0.35, 0.50, 0.65],
+  "validation_tie_tolerance": 0.01,
+  "test_targets": {"min_balanced_accuracy": 0.80, "min_recall_per_class": 0.75, "min_ml_gain_over_rule": 0.02}
+}

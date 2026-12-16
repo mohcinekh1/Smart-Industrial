@@ -1,0 +1,69 @@
+{
+  "model_id": "pvdaq2107-forecast-v1",
+  "status": "EXPERIMENTAL_TEMPORAL_HOLDOUT_SAME_SITE",
+  "selected": "hist_gradient_boosting",
+  "validation": {
+    "persistence": {
+      "n": 1236,
+      "mae_kw": 26.483562462783173,
+      "rmse_kw": 39.24469335172349,
+      "bias_kw": 6.673594818770225
+    },
+    "linear_ramp": {
+      "n": 1236,
+      "mae_kw": 14.854306851132685,
+      "rmse_kw": 41.67635201547518,
+      "bias_kw": 2.498578637540452
+    },
+    "ridge": {
+      "n": 1236,
+      "mae_kw": 18.577964364097507,
+      "rmse_kw": 32.709111093415025,
+      "bias_kw": -9.915818813094392
+    },
+    "hist_gradient_boosting": {
+      "n": 1236,
+      "mae_kw": 14.558881514108538,
+      "rmse_kw": 31.519965824921503,
+      "bias_kw": 3.1004968078300883
+    }
+  },
+  "evaluation": {
+    "persistence": {
+      "n": 1116,
+      "mae_kw": 26.851326172043013,
+      "rmse_kw": 38.13491301150971,
+      "bias_kw": 6.522724007168459
+    },
+    "linear_ramp": {
+      "n": 1116,
+      "mae_kw": 14.567455172043012,
+      "rmse_kw": 46.38097652506356,
+      "bias_kw": 2.0369892365591404
+    },
+    "ridge": {
+      "n": 1116,
+      "mae_kw": 22.66178254202332,
+      "rmse_kw": 32.170800303227445,
+      "bias_kw": -17.179111748615952
+    },
+    "hist_gradient_boosting": {
+      "n": 1116,
+      "mae_kw": 14.336028485721773,
+      "rmse_kw": 28.364586289000716,
+      "bias_kw": 3.9108377245817425
+    }
+  },
+  "evaluation_candidates": 1117,
+  "evaluated": 1116,
+  "out_of_training_range": 1,
+  "improvement_over_persistence_pct": 46.609607310017644,
+  "empirical_validation_error_q90_kw": 27.263445369948784,
+  "empirical_evaluation_band_coverage": 0.9229390681003584,
+  "limits": [
+    "One site; previously explored historical data; no independent-site qualification.",
+    "No future weather; cloud transients can remain unpredictable.",
+    "Forecast actual production, not healthy expected power or remaining life.",
+    "Uncertainty band describes August residuals; it is not guaranteed coverage."
+  ]
+}

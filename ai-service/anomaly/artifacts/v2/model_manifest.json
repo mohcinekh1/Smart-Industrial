@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "bundle_file": "model1_pvdaq2107_v2.joblib",
+  "bundle_sha256": "690805bc5ac57299bb019e773832aa7cf56228193c52fe96403cf90692c7765a",
+  "protocol_sha256": "a156ccb2f1bcd1f6898855a4a6b9b4f515e14bb0023a482b0cf807dd4f810790",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "runtime_sha256": {
+    "reference_power_v2.py": "3df826af28d53b399720d5d3bc9b8aa33cb3d2a98fa4b06f4cee8796cd19a53d",
+    "detector_v2.py": "f72f450f9aef0b0ef68c8577e2fc7f1a2b46b3efe2db05a9ea82ee70acfb6c3b",
+    "input_quality.py": "ef48a89783deaff8680741bf2fc69df79830827aec35e0055ef15bc2e5c7df99",
+    "train_detector.py": "6ab63c6327164745e23e5b046b4895fbcd71f682cb9dec2930455c0ef91058a4"
+  },
+  "training_code_sha256": "064bf9fe524c148d67e00820a6163c60067e55661c9226e4a28fd918f6bad499",
+  "output_sha256": {
+    "validation.json": "0c43c2c69a8e693b5c9c422fa92349caee5f0265a9e016dc6dead90fdcb62495",
+    "validation_predictions.csv": "b5795c5e7909d76b5ea3824d39fa8ee6375d58f056df7e97722904f25ad379fb",
+    "example_window.json": "e507f21b80869a936800aa43dcf34a49a232abada9bb3b04372d31b4fd25bcf8"
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SIIP - Simulation solaire experimentale",
+    "version": "2026-12-16",
+    "description": "Calcul solaire agrege et atelier electrique pedagogique distinct, sous session et droit installation. Aucune mesure ni analyse IA creee."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8082"
+    },
+    {
+      "url": "http://127.0.0.1:8080"
+    }
+  ],
+  "security": [
+    {
+      "localSession": []
+    },
+    {
+      "demoSession": []
+    }
+  ],
+  "paths": {
+    "/api/v1/installations/{site}/simulation/solar/profile": {
+      "parameters": [
+        {
+          "name": "site",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "readSolarSimulationProfile",
+        "summary": "Relire le profil, ses hypotheses et sa coherence documentaire",
+        "responses": {
+          "200": {
+            "description": "Profil experimental et revue non industrielle",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session absente ou expiree"
+          },
+          "403": {
+            "description": "Installation non autorisee ou jeton CSRF absent/invalide"
+          },
+          "503": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/installations/{site}/simulation/solar": {
+      "parameters": [
+        {
+          "name": "site",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "compareSolarScenarios",
+        "summary": "Comparer deux conditions meteo avec le meme profil",
+        "parameters": [
+          {
+            "name": "X-CSRF-TOKEN",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ComparisonInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Puissances experimentales, ecart et provenance",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComparisonResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session absente ou expiree"
+          },
+          "403": {
+            "description": "Installation non autorisee ou jeton CSRF absent/invalide"
+          },
+          "409": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/installations/{site}/simulation/solar/panels/profile": {
+      "parameters": [
+        {
+          "name": "site",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "readPanelWorkshopProfile",
+        "summary": "Profil pedagogique de neuf modules, topology et hypotheses",
+        "responses": {
+          "200": {
+            "description": "Profil experimental et revue non industrielle",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PanelProfile"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session absente ou expiree"
+          },
+          "403": {
+            "description": "Installation non autorisee ou jeton CSRF absent/invalide"
+          },
+          "503": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/installations/{site}/simulation/solar/panels": {
+      "parameters": [
+        {
+          "name": "site",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "comparePanelWorkshop",
+        "summary": "Calculer attenuation uniforme et ouverture de chaine, meme meteo",
+        "parameters": [
+          {
+            "name": "X-CSRF-TOKEN",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PanelComparisonInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Puissances experimentales, ecart et provenance",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PanelComparisonResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session absente ou expiree"
+          },
+          "403": {
+            "description": "Installation non autorisee ou jeton CSRF absent/invalide"
+          },
+          "409": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Erreur controlee, sans chemin local ni secret",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "localSession": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "JSESSIONID"
+      },
+      "demoSession": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "SIIP_DEMO_SESSION"
+      }
+    },
+    "schemas": {
+      "Conditions": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "poa_w_m2",
+          "ambient_temperature_c",
+          "wind_speed_m_s"
+        ],
+        "properties": {
+          "poa_w_m2": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1400,
+            "description": "Irradiance POA en W/m2"
+          },
+          "ambient_temperature_c": {
+            "type": "number",
+            "minimum": -25,
+            "maximum": 45,
+            "description": "Temperature de l air en degC"
+          },
+          "wind_speed_m_s": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "Vent explicite de scenario en m/s"
+          }
+        }
+      },
+      "ComparisonInput": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reference",
+          "scenario",
+          "acceptExperimental",
+          "profileSha256"
+        ],
+        "properties": {
+          "reference": {
+            "$ref": "#/components/schemas/Conditions"
+          },
+          "scenario": {
+            "$ref": "#/components/schemas/Conditions"
+          },
+          "acceptExperimental": {
+            "type": "boolean",
+            "const": true
+          },
+          "profileSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "Output": {
+        "type": "object",
+        "required": [
+          "inputs",
+          "ac_power_kw",
+          "dc_power_kw",
+          "dc_after_losses_kw",
+          "estimated_cell_temperature_c",
+          "ac_limit_kw",
+          "inverter_clipped"
+        ],
+        "properties": {
+          "inputs": {
+            "$ref": "#/components/schemas/Conditions"
+          },
+          "ac_power_kw": {
+            "type": "number"
+          },
+          "dc_power_kw": {
+            "type": "number"
+          },
+          "dc_after_losses_kw": {
+            "type": "number"
+          },
+          "estimated_cell_temperature_c": {
+            "type": "number"
+          },
+          "ac_limit_kw": {
+            "type": "number"
+          },
+          "inverter_clipped": {
+            "type": "boolean"
+          },
+          "scientific_status": {
+            "const": "UNVALIDATED_PHYSICS_CANDIDATE"
+          }
+        }
+      },
+      "ComparisonResult": {
+        "type": "object",
+        "required": [
+          "model_id",
+          "scientific_status",
+          "profile_sha256",
+          "reference",
+          "scenario",
+          "delta_ac_kw",
+          "delta_ac_percent",
+          "energy_kwh"
+        ],
+        "properties": {
+          "model_id": {
+            "const": "siip-pvwatts-noct-aggregate-v1"
+          },
+          "scientific_status": {
+            "const": "UNVALIDATED_PHYSICS_CANDIDATE"
+          },
+          "profile_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "reference": {
+            "$ref": "#/components/schemas/Output"
+          },
+          "scenario": {
+            "$ref": "#/components/schemas/Output"
+          },
+          "delta_ac_kw": {
+            "type": "number",
+            "description": "Scenario moins reference en kW"
+          },
+          "delta_ac_percent": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Null si reference a zero"
+          },
+          "energy_kwh": {
+            "type": "null"
+          }
+        }
+      },
+      "Profile": {
+        "type": "object",
+        "required": [
+          "profile_id",
+          "profile_sha256",
+          "scientific_status",
+          "hardware",
+          "parameters",
+          "parameter_provenance",
+          "review",
+          "limitations"
+        ],
+        "properties": {
+          "profile_id": {
+            "type": "string"
+          },
+          "profile_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "scientific_status": {
+            "const": "UNVALIDATED_PHYSICS_CANDIDATE"
+          },
+          "hardware": {
+            "type": "object"
+          },
+          "parameters": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "parameter_provenance": {
+            "type": "object"
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "CONSISTENT_WITH_DECLARED_SOURCES"
+              },
+              "field_validated": {
+                "const": false
+              }
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "code",
+          "message",
+          "correlationId"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "correlationId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "PanelComparisonInput": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "weather",
+          "shadingPercent",
+          "acceptExperimental",
+          "profileSha256"
+        ],
+        "properties": {
+          "weather": {
+            "$ref": "#/components/schemas/Conditions"
+          },
+          "shadedPanelId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^P[1-9]$"
+          },
+          "disconnectedPanelId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^P[1-9]$"
+          },
+          "shadingPercent": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "acceptExperimental": {
+            "const": true
+          },
+          "profileSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "description": "Atelier pedagogique 9 panneaux, distinct du cablage inconnu de PVDAQ. Sans panneau ombrage, attenuation obligatoirement nulle."
+      },
+      "PanelProfile": {
+        "type": "object",
+        "required": [
+          "model_id",
+          "physical_scope",
+          "profile_sha256",
+          "field_validated",
+          "topology",
+          "parameters",
+          "provenance",
+          "limitations"
+        ],
+        "properties": {
+          "model_id": {
+            "const": "siip-cec-panel-workshop-v1"
+          },
+          "physical_scope": {
+            "const": "PEDAGOGICAL_NINE_PANEL_ARRAY_NOT_PVDAQ"
+          },
+          "profile_sha256": {
+            "type": "string"
+          },
+          "field_validated": {
+            "const": false
+          },
+          "topology": {
+            "type": "object"
+          },
+          "parameters": {
+            "type": "object"
+          },
+          "provenance": {
+            "type": "object"
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "PanelStringOutput": {
+        "type": "object",
+        "required": [
+          "string_id",
+          "panel_ids",
+          "status",
+          "current_a",
+          "voltage_v",
+          "dc_power_kw"
+        ],
+        "properties": {
+          "string_id": {
+            "type": "string",
+            "enum": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          "panel_ids": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "pattern": "^P[1-9]$"
+            }
+          },
+          "status": {
+            "enum": [
+              "ACTIVE",
+              "OPEN_CIRCUIT"
+            ]
+          },
+          "current_a": {
+            "type": "number",
+            "minimum": 0
+          },
+          "voltage_v": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "dc_power_kw": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      "PanelStateOutput": {
+        "type": "object",
+        "required": [
+          "panel_id",
+          "string_id",
+          "string_open",
+          "disconnected",
+          "bypassed",
+          "effective_irradiance_w_m2",
+          "estimated_cell_temperature_c",
+          "voltage_v",
+          "current_a",
+          "dc_contribution_kw"
+        ],
+        "properties": {
+          "panel_id": {
+            "type": "string",
+            "pattern": "^P[1-9]$"
+          },
+          "string_id": {
+            "type": "string"
+          },
+          "string_open": {
+            "type": "boolean"
+          },
+          "disconnected": {
+            "type": "boolean"
+          },
+          "bypassed": {
+            "type": "boolean"
+          },
+          "effective_irradiance_w_m2": {
+            "type": "number",
+            "minimum": 0
+          },
+          "estimated_cell_temperature_c": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "current_a": {
+            "type": "number",
+            "minimum": 0
+          },
+          "voltage_v": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "dc_contribution_kw": {
+            "type": "number",
+            "description": "Contribution signee : la diode conductrice consomme de la puissance."
+          }
+        }
+      },
+      "PanelOutput": {
+        "type": "object",
+        "required": [
+          "inputs",
+          "effects",
+          "strings",
+          "panels",
+          "ac_power_kw",
+          "dc_power_kw",
+          "dc_after_losses_kw",
+          "ac_limit_kw"
+        ],
+        "properties": {
+          "inputs": {
+            "$ref": "#/components/schemas/Conditions"
+          },
+          "effects": {
+            "type": "object"
+          },
+          "strings": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "$ref": "#/components/schemas/PanelStringOutput"
+            }
+          },
+          "panels": {
+            "type": "array",
+            "minItems": 9,
+            "maxItems": 9,
+            "items": {
+              "$ref": "#/components/schemas/PanelStateOutput"
+            }
+          },
+          "ac_power_kw": {
+            "type": "number",
+            "minimum": 0
+          },
+          "dc_power_kw": {
+            "type": "number",
+            "minimum": 0
+          },
+          "dc_after_losses_kw": {
+            "type": "number",
+            "minimum": 0
+          },
+          "ac_limit_kw": {
+            "const": 3
+          }
+        }
+      },
+      "PanelComparisonResult": {
+        "type": "object",
+        "required": [
+          "model_id",
+          "scientific_status",
+          "physical_scope",
+          "profile_sha256",
+          "reference",
+          "scenario",
+          "delta_ac_kw",
+          "delta_ac_percent",
+          "delta_definition",
+          "energy_kwh"
+        ],
+        "properties": {
+          "model_id": {
+            "const": "siip-cec-panel-workshop-v1"
+          },
+          "scientific_status": {
+            "const": "UNVALIDATED_PHYSICS_CANDIDATE"
+          },
+          "physical_scope": {
+            "const": "PEDAGOGICAL_NINE_PANEL_ARRAY_NOT_PVDAQ"
+          },
+          "profile_sha256": {
+            "type": "string"
+          },
+          "reference": {
+            "$ref": "#/components/schemas/PanelOutput"
+          },
+          "scenario": {
+            "$ref": "#/components/schemas/PanelOutput"
+          },
+          "delta_ac_kw": {
+            "type": "number"
+          },
+          "delta_ac_percent": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "delta_definition": {
+            "const": "scenario_minus_reference"
+          },
+          "energy_kwh": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  }
+}

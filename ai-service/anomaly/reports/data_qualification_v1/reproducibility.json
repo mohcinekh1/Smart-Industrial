@@ -1,0 +1,8 @@
+{
+  "two_runs_identical": true,
+  "sha256": {
+    "summary.json": "b1fc77ae221bfc59024a29106586da73d9e94c419cdfa2e48b56c62972f3cbd2",
+    "input_decisions.csv": "0420644ada13dcd36d2830fa58339a650f0f7fed1dcc244328f6452c0aaa5369",
+    "RAPPORT.md": "cad2f899e4443d98f3872871ac00a6a0430517833d6c70a2286e62ba45fddbf0"
+  }
+}

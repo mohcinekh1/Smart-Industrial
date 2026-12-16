@@ -1,0 +1,7 @@
+# Preserve byte-identical scientific sources and datasets: manifests verify SHA256.
+* -text
+*.png binary
+*.jpg binary
+*.docx binary
+*.joblib binary
+*.gz binary

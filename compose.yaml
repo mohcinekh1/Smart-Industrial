@@ -1,0 +1,89 @@
+name: siip
+services:
+  database:
+    image: timescale/timescaledb:2.32.2-pg17@sha256:844aeb5302947ea03687b2d36e385632095b1aaf5c13ecea5380b25856ea33bc
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: siip
+      POSTGRES_USER: siip_owner
+      POSTGRES_PASSWORD: ${SIIP_DB_PASSWORD:?Create .env from .env.example}
+      TIMESCALEDB_TELEMETRY: 'off'
+      TS_TUNE_MEMORY: 1GB
+      TS_TUNE_NUM_CPUS: '2'
+    command: [postgres, -c, timezone=UTC, -c, timescaledb.telemetry_level=off, -c, max_connections=40]
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U siip_owner -d siip']
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  initialize:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.init
+    environment:
+      PGHOST: database
+      PGDATABASE: siip
+      PGUSER: siip_owner
+      PGPASSWORD: ${SIIP_DB_PASSWORD}
+      SIIP_DEMO_PASSWORD: ${SIIP_DEMO_PASSWORD:-SiipDemo2026!}
+    depends_on:
+      database:
+        condition: service_healthy
+    restart: 'no'
+  ai:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.ai
+    restart: unless-stopped
+    environment:
+      SIIP_AI_API_KEY: ${SIIP_AI_API_KEY:?Create .env from .env.example}
+    healthcheck:
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8001/health",timeout=3)']
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 60s
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.backend
+    restart: unless-stopped
+    environment:
+      SIIP_JDBC_URL: jdbc:postgresql://database:5432/siip
+      SIIP_DB_USER: siip_owner
+      SIIP_DB_PASSWORD: ${SIIP_DB_PASSWORD}
+      SIIP_AI_URL: http://ai:8001
+      SIIP_AI_API_KEY: ${SIIP_AI_API_KEY}
+      SERVER_ADDRESS: 0.0.0.0
+      SERVER_PORT: '8080'
+      SERVER_SERVLET_SESSION_COOKIE_NAME: SIIP_DOCKER_SESSION
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+      ai:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8080/api/security/csrf",timeout=3)']
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 60s
+  frontend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.frontend
+    restart: unless-stopped
+    ports:
+      - 127.0.0.1:${SIIP_HTTP_PORT:-5174}:80
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1/]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+volumes:
+  database:

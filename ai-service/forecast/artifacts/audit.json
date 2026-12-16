@@ -1,0 +1,52 @@
+{
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "protocol_sha256": "f6e9324d62219931b94beed376cf280165651521be42ff017b14d1fd6cdb1b87",
+  "rows": 29371,
+  "duplicates": 0,
+  "missing_by_field": {
+    "ac_power_kw": 0,
+    "poa_irradiance_w_m2": 9528,
+    "ambient_temperature_c": 36
+  },
+  "excluded_reasons": {
+    "LOW_IRRADIANCE": 7382,
+    "MISSING_MEASUREMENTS": 8301,
+    "HISTORY_NOT_READY": 979
+  },
+  "partitions": {
+    "train": {
+      "n": 7280,
+      "first_target": "2024-01-01T17:00:00+00:00",
+      "last_target": "2024-08-01T02:00:00+00:00",
+      "mean_target_kw": 435.866253110989
+    },
+    "validation": {
+      "n": 1236,
+      "first_target": "2024-08-01T16:00:00+00:00",
+      "last_target": "2024-09-01T01:45:00+00:00",
+      "mean_target_kw": 409.69456038834954
+    },
+    "evaluation": {
+      "n": 1117,
+      "first_target": "2024-09-01T16:00:00+00:00",
+      "last_target": "2024-10-01T01:15:00+00:00",
+      "mean_target_kw": 409.34388531423457
+    }
+  },
+  "features": [
+    "power_t",
+    "power_t_minus_1",
+    "power_t_minus_2",
+    "power_t_minus_3",
+    "irradiance_t",
+    "temperature_t",
+    "power_ramp",
+    "irradiance_ramp",
+    "target_hour_sin",
+    "target_hour_cos",
+    "target_year_sin",
+    "target_year_cos"
+  ],
+  "future_weather_used": false,
+  "cross_partition_windows": 0
+}

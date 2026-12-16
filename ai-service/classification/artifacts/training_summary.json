@@ -1,0 +1,203 @@
+{
+  "protocol_sha256": "f869c24e2eb2fca288beb5aa187dd53ac782c67b6c9db2dbad16d7917f8ab10b",
+  "selected": "arbre",
+  "n_train": 4693,
+  "n_validation": 5231,
+  "input_hashes": {
+    "train": "15186837f9694b79bfdd7350f0eaf266438593b6a49abda1820688563f0c7ce2",
+    "validation": "fd2dbbb92fa5db4d5404e5b3d7bdf62e34e00539b5d0c695e8c3007a94fa92a9"
+  },
+  "calibration": {
+    "regle_simple": {
+      "balanced_accuracy_by_group": 0.8019728314191711,
+      "recall_by_group_class": {
+        "0": 0.7461115633436364,
+        "1": 0.8578340994947058
+      },
+      "groups": {
+        "mars_fraction": {
+          "0": 0.8523002421307506,
+          "1": 0.9805825242718447
+        },
+        "mars_intermittent_1": {
+          "0": 0.7235294117647059,
+          "1": 0.8642384105960265
+        },
+        "mars_intermittent_2": {
+          "0": 0.6948356807511737,
+          "1": 0.9580324909747292
+        },
+        "mars_intermittent_3": {
+          "0": 0.7137809187279152,
+          "1": 0.628482972136223
+        }
+      },
+      "confusion_matrix_rows_actual_columns_predicted": [
+        [
+          825,
+          254
+        ],
+        [
+          420,
+          3732
+        ]
+      ],
+      "by_window": {
+        "0": {
+          "support": 1079,
+          "precision": 0.6626506024096386,
+          "recall": 0.7645968489341983,
+          "f1": 0.7099827882960413
+        },
+        "1": {
+          "support": 4152,
+          "precision": 0.9362769693928751,
+          "recall": 0.8988439306358381,
+          "f1": 0.91717866797739
+        }
+      },
+      "f1_macro_by_window": 0.8135807281367157,
+      "false_shading_flags": 254
+    },
+    "arbre": {
+      "balanced_accuracy_by_group": 0.8663744815932695,
+      "recall_by_group_class": {
+        "0": 0.9441110181599918,
+        "1": 0.7886379450265472
+      },
+      "groups": {
+        "mars_fraction": {
+          "0": 0.9903147699757869,
+          "1": 1.0
+        },
+        "mars_intermittent_1": {
+          "0": 0.9705882352941176,
+          "1": 0.9006622516556292
+        },
+        "mars_intermittent_2": {
+          "0": 0.8685446009389671,
+          "1": 0.7120938628158845
+        },
+        "mars_intermittent_3": {
+          "0": 0.9469964664310954,
+          "1": 0.541795665634675
+        }
+      },
+      "confusion_matrix_rows_actual_columns_predicted": [
+        [
+          1027,
+          52
+        ],
+        [
+          936,
+          3216
+        ]
+      ],
+      "by_window": {
+        "0": {
+          "support": 1079,
+          "precision": 0.5231788079470199,
+          "recall": 0.9518072289156626,
+          "f1": 0.6752136752136753
+        },
+        "1": {
+          "support": 4152,
+          "precision": 0.9840881272949816,
+          "recall": 0.7745664739884393,
+          "f1": 0.8668463611859838
+        }
+      },
+      "f1_macro_by_window": 0.7710300181998295,
+      "false_shading_flags": 52
+    },
+    "xgboost": {
+      "balanced_accuracy_by_group": 0.8757403601151634,
+      "recall_by_group_class": {
+        "0": 0.9438154594972811,
+        "1": 0.8076652607330459
+      },
+      "groups": {
+        "mars_fraction": {
+          "0": 0.9515738498789347,
+          "1": 1.0
+        },
+        "mars_intermittent_1": {
+          "0": 0.9705882352941176,
+          "1": 0.9211920529801324
+        },
+        "mars_intermittent_2": {
+          "0": 0.9061032863849765,
+          "1": 0.7490974729241877
+        },
+        "mars_intermittent_3": {
+          "0": 0.9469964664310954,
+          "1": 0.5603715170278638
+        }
+      },
+      "confusion_matrix_rows_actual_columns_predicted": [
+        [
+          1019,
+          60
+        ],
+        [
+          817,
+          3335
+        ]
+      ],
+      "by_window": {
+        "0": {
+          "support": 1079,
+          "precision": 0.5550108932461874,
+          "recall": 0.9443929564411492,
+          "f1": 0.6991423670668954
+        },
+        "1": {
+          "support": 4152,
+          "precision": 0.9823269513991163,
+          "recall": 0.8032273603082851,
+          "f1": 0.8837948853849211
+        }
+      },
+      "f1_macro_by_window": 0.7914686262259083,
+      "false_shading_flags": 60
+    }
+  },
+  "thresholds": {
+    "regle_simple": 0.1,
+    "arbre": 0.65,
+    "xgboost": 0.65
+  },
+  "parameters": {
+    "regle_simple": {},
+    "arbre": {
+      "max_depth": 3,
+      "min_samples_leaf": 35
+    },
+    "xgboost": {
+      "max_depth": 2,
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "n_jobs": 1,
+      "tree_method": "hist",
+      "random_state": 2107,
+      "eval_metric": "logloss"
+    }
+  },
+  "baseline_coefficient": 1.3214138923140155,
+  "model_version": "model2_pv_reunion_v1",
+  "source_hashes": {
+    "classifier.py": "9ea1330180917386dd29566c374c754ce010cb25abecdba6bd557241e80678ed",
+    "prepare_windows.py": "c47d1c41128ddb36a4af40e9fc6d07ba5137cc03d54b1a88815016580afb5983",
+    "train.py": "09bb61a1654b2aa7c1f4bcccb30fe3a89e8899910588f9419df6d055dc5b9df0"
+  },
+  "environment": {
+    "python": "3.13.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "artifact_sha256": "1968ce57a88ceffe4a84c6fcc4ea3c61bbafeb2346c090a1d3598dd1f7f7cad4"
+}

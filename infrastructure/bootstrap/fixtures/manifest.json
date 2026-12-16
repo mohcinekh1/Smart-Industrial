@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "kind": "PUBLIC_DATASET_AND_EXPLICIT_DEMO_WORKFLOW",
+  "contains_credentials": false,
+  "telemetry_source": "PVDAQ 2107, CC BY 4.0, doi:10.25984/1846021",
+  "classification_source": "PV Reunion, CC BY 4.0, doi:10.5281/zenodo.7828879",
+  "tables": [
+    {
+      "table": "installation",
+      "columns": [
+        "id",
+        "domain_id",
+        "code",
+        "name",
+        "time_zone",
+        "profile_code",
+        "profile_version",
+        "active",
+        "created_at",
+        "updated_at"
+      ],
+      "file": "installation.csv.gz",
+      "rows": 1,
+      "sha256": "768b77b5f3564fc3dc6ec1e30d2ddeabd1603fdf368f9e6e631ed7004683f3b8",
+      "csv_sha256": "13d5084e5985171175e4f1f837c851d90168a58af22cd00c2aba9e64e42ebcf5"
+    },
+    {
+      "table": "app_user",
+      "columns": [
+        "id",
+        "normalized_email",
+        "display_name",
+        "status",
+        "created_at",
+        "updated_at",
+        "version",
+        "session_version",
+        "created_by",
+        "creation_key",
+        "creation_fingerprint"
+      ],
+      "file": "app_user.csv.gz",
+      "rows": 4,
+      "sha256": "b6686e0804ad1f3c80077e93eaf420022a4a6556878ed6f042bc9c069215a6f1",
+      "csv_sha256": "227cb00202bf325c2c639073c2a898d9a5c6d9923317f5c8396b15dc25062ad1"
+    },
+    {
+      "table": "equipment_type",
+      "columns": [
+        "id",
+        "domain_id",
+        "code",
+        "name",
+        "configuration_schema",
+        "active",
+        "created_at"
+      ],
+      "file": "equipment_type.csv.gz",
+      "rows": 2,
+      "sha256": "984edc7e91b88394329f64ab0eee2c65c5270d0df34f2acca4d4c57c3134910d",
+      "csv_sha256": "ab5f5b3a61191290093557f40284c710186b4d6ad15865405797cf1548d379c4"
+    },
+    {
+      "table": "equipment",
+      "columns": [
+        "id",
+        "installation_id",
+        "domain_id",
+        "equipment_type_id",
+        "code",
+        "name",
+        "external_id",
+        "parameters",
+        "active",
+        "created_at",
+        "updated_at"
+      ],
+      "file": "equipment.csv.gz",
+      "rows": 2,
+      "sha256": "1c5dd7f44142c25349cb7692e7d4d035545688a0fbdfa0a8af2dd8585bdc2d97",
+      "csv_sha256": "f26c5d1150546c9048dec3f700e5b6e55be19e921c195fd15b7237b8c8bc9196"
+    },
+    {
+      "table": "component",
+      "columns": [
+        "id",
+        "equipment_id",
+        "code",
+        "name",
+        "component_type_code",
+        "active",
+        "created_at"
+      ],
+      "file": "component.csv.gz",
+      "rows": 0,
+      "sha256": "1a35cdc4577ecdae348a6a1f0acc71148e04d7ed910cc6c00fe7820f46d512a1",
+      "csv_sha256": "d4ce84f14a61ab054ec5004ebb37d01c777947967fade14fec26307ae6fb4712"
+    },
+    {
+      "table": "measurement_definition",
+      "columns": [
+        "id",
+        "domain_id",
+        "code",
+        "version",
+        "name",
+        "value_kind",
+        "dimension",
+        "canonical_unit",
+        "aggregation",
+        "allowed_values",
+        "created_at"
+      ],
+      "file": "measurement_definition.csv.gz",
+      "rows": 3,
+      "sha256": "7a30710d8fe4ee98c7f136372f567493f16dbcedbbcfa18c8a7f0358eeaf1410",
+      "csv_sha256": "f45dc54bfe6c81d5ae3083d01116abfd3ff464474d82a00988bb60681caad7d1"
+    },
+    {
+      "table": "sensor",
+      "columns": [
+        "id",
+        "installation_id",
+        "domain_id",
+        "equipment_id",
+        "component_id",
+        "measurement_definition_id",
+        "value_kind",
+        "code",
+        "name",
+        "instrument_reference",
+        "expected_interval_seconds",
+        "active",
+        "created_at"
+      ],
+      "file": "sensor.csv.gz",
+      "rows": 3,
+      "sha256": "eea041d347bd11f7539ab1109728fd7b39709bf1116798511472a907b316b60f",
+      "csv_sha256": "a10b06d06df3bc23c2439306b3b2136bcea7bbdc2884b528be6617f3653c44e6"
+    },
+    {
+      "table": "data_source",
+      "columns": [
+        "id",
+        "installation_id",
+        "code",
+        "configuration_version",
+        "source_kind",
+        "generation_method",
+        "timestamp_time_zone",
+        "source_reference",
+        "dataset_version",
+        "license",
+        "metadata",
+        "active",
+        "created_at"
+      ],
+      "file": "data_source.csv.gz",
+      "rows": 2,
+      "sha256": "da54f45632b11a09c666adb028a9ec4e8224512e5bf09e2847f9cce78d6bb7d3",
+      "csv_sha256": "1d2fe4abec32d2c506e8c5959e56ee49951ece03d9b0f2d0a36db8cfd982fa29"
+    },
+    {
+      "table": "source_channel",
+      "columns": [
+        "id",
+        "installation_id",
+        "data_source_id",
+        "sensor_id",
+        "external_signal",
+        "source_unit",
+        "normalization_rule",
+        "created_at"
+      ],
+      "file": "source_channel.csv.gz",
+      "rows": 6,
+      "sha256": "03fa21433050617c7c3f60bd605bc45f5240fa12d27e1cdd4f7d914e49ba0d50",
+      "csv_sha256": "09cb57905d492e225e12caf04e227ac35128dd3f3792cd3a76df003d2c867fb4"
+    },
+    {
+      "table": "ingestion_receipt",
+      "columns": [
+        "id",
+        "installation_id",
+        "data_source_id",
+        "message_id",
+        "payload_sha256",
+        "payload_content",
+        "received_at",
+        "outcome",
+        "rejection_code"
+      ],
+      "file": "ingestion_receipt.csv.gz",
+      "rows": 5,
+      "sha256": "d1dfaa010d9b8f98d8cc9f05b3b94d847ce4f09ad9930a73e9588d8504fc5a0b",
+      "csv_sha256": "2ee44b0e3e1619d010312b2e68cf361c0433ec5b01634717930c9f4a8e1092d5"
+    },
+    {
+      "table": "sensor_measurement",
+      "columns": [
+        "source_channel_id",
+        "observed_at",
+        "interval_end",
+        "installation_id",
+        "data_source_id",
+        "sensor_id",
+        "ingestion_receipt_id",
+        "value_kind",
+        "value_numeric",
+        "value_enum",
+        "value_boolean",
+        "raw_value",
+        "source_unit",
+        "quality_status",
+        "quality_reason"
+      ],
+      "file": "sensor_measurement.csv.gz",
+      "rows": 1440,
+      "sha256": "c4d9cd73f9e2d62244de014f0fdfa1678c814164120ccae254b80d0636297205",
+      "csv_sha256": "0ec65ace7417a82a960b808f53ccfd26b8ea033a960b33a711729f03781f4bf0"
+    },
+    {
+      "table": "receipt_measurement",
+      "columns": [
+        "ingestion_receipt_id",
+        "data_source_id",
+        "installation_id",
+        "source_channel_id",
+        "sensor_id",
+        "observed_at"
+      ],
+      "file": "receipt_measurement.csv.gz",
+      "rows": 1440,
+      "sha256": "0108fd6f056ad066f3e2a60cd6106b772c1b7cf9a653d97bdf59d0c7fb34dc88",
+      "csv_sha256": "7bdfd9ec606fa5288d93ce09184d1ad8e4efdbff92eb01d1c3db8952bf5741ed"
+    },
+    {
+      "table": "sensor_quality_event",
+      "columns": [
+        "id",
+        "installation_id",
+        "sensor_id",
+        "data_source_id",
+        "code",
+        "started_at",
+        "ended_at",
+        "detected_at",
+        "rule_version",
+        "evidence"
+      ],
+      "file": "sensor_quality_event.csv.gz",
+      "rows": 0,
+      "sha256": "898a6641101dfb7a616e3b6c8181f2297d2abfe8c04c2268d405aeb500d28e18",
+      "csv_sha256": "7cd194f544bb7f0db2e45b967bcb90769482529e6b0109295e7e7f4639ea6b0a"
+    },
+    {
+      "table": "user_role",
+      "columns": [
+        "user_id",
+        "role_id",
+        "role_scope",
+        "granted_at",
+        "revoked_at",
+        "granted_by"
+      ],
+      "file": "user_role.csv.gz",
+      "rows": 1,
+      "sha256": "0dd96a125615bf19bd957401733f617cbef27405f48d0a69779661b82e3fec88",
+      "csv_sha256": "aec721956bb6936c4376e9262849075200de1ff394b4215096a4e70bb1fbb107"
+    },
+    {
+      "table": "installation_access",
+      "columns": [
+        "user_id",
+        "installation_id",
+        "role_id",
+        "role_scope",
+        "granted_at",
+        "revoked_at",
+        "granted_by"
+      ],
+      "file": "installation_access.csv.gz",
+      "rows": 3,
+      "sha256": "c30bb7b86e9c386094ced75561fada2bcba748de8efdd0e5dabb87c5504c1cb7",
+      "csv_sha256": "18d66068c9d8fa3ad63a7ffb07354d7ffaaa07cf845a67afad6c9a66acb1c8a8"
+    },
+    {
+      "table": "diagnostic_analysis",
+      "columns": [
+        "id",
+        "installation_id",
+        "requested_by",
+        "request_key",
+        "request_sha256",
+        "task",
+        "status",
+        "input_scope",
+        "data_source_id",
+        "dataset_reference",
+        "model_id",
+        "model_sha256",
+        "scientific_status",
+        "reason",
+        "started_at",
+        "recorded_at",
+        "data_start",
+        "data_end",
+        "request_payload",
+        "input_snapshot",
+        "result_snapshot",
+        "schema_version"
+      ],
+      "file": "diagnostic_analysis.csv.gz",
+      "rows": 18,
+      "sha256": "11717e9b52fcd5a81a5c6d106a32465e66b0d38f73145ce38b515b280c623ddc",
+      "csv_sha256": "188fc972f8d99cd49a0fa120a45223f99922d3e9d9fe52940e386c12492e5ec7"
+    },
+    {
+      "table": "diagnostic_alert",
+      "columns": [
+        "id",
+        "installation_id",
+        "analysis_id",
+        "evidence_key",
+        "rule_version",
+        "status",
+        "created_by",
+        "creation_comment",
+        "created_at",
+        "updated_at",
+        "version"
+      ],
+      "file": "diagnostic_alert.csv.gz",
+      "rows": 2,
+      "sha256": "dbe5da8a4d06537961a431ead6a02802849bafbaf0dce4155232efab81283502",
+      "csv_sha256": "13c70be15a4bce3f740c61281b0c0a9ee07d4d481fc5c2f33754ad5b71dc45c1"
+    },
+    {
+      "table": "maintenance_intervention",
+      "columns": [
+        "id",
+        "installation_id",
+        "alert_id",
+        "created_by",
+        "request_key",
+        "request_sha256",
+        "title",
+        "description",
+        "assignee_id",
+        "scheduled_at",
+        "status",
+        "report",
+        "created_at",
+        "updated_at",
+        "version"
+      ],
+      "file": "maintenance_intervention.csv.gz",
+      "rows": 3,
+      "sha256": "95083a83c98b1dc670ba1b138c98f95a9a650b739c83d2636e11762b8879ba86",
+      "csv_sha256": "577222cba93e6104634464c8f1ad84b5de0a8853e0fcbb784f955d3a3e035a13"
+    },
+    {
+      "table": "audit_event",
+      "columns": [
+        "id",
+        "installation_id",
+        "actor_kind",
+        "actor_user_id",
+        "action_code",
+        "target_type",
+        "target_reference",
+        "occurred_at",
+        "correlation_id",
+        "details"
+      ],
+      "file": "audit_event.csv.gz",
+      "rows": 18,
+      "sha256": "c52fe14c095007189e2c45e0be327dbb5e28812120595f9b4e7f7086f85a1ba8",
+      "csv_sha256": "558d521a5149c0b3c9e7037c3ef85ac1600239e7212f8c43f04bce825f2a99de"
+    }
+  ]
+}

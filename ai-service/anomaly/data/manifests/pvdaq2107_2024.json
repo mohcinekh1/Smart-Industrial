@@ -1,0 +1,48 @@
+{
+  "dataset_id": "pvdaq-2107-meter-2024-v1",
+  "system_id": 2107,
+  "scope": "site_ac_meter",
+  "source_kind": "PUBLIC_DATASET",
+  "source": {
+    "catalogue": "https://data.openei.org/submissions/4568",
+    "doi": "10.25984/1846021",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "base_url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/"
+  },
+  "metadata": {
+    "path": "metadata/2107_system_metadata.json",
+    "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5"
+  },
+  "alignment": {
+    "timezone": "America/Los_Angeles",
+    "source_timestamp": "measured_on",
+    "timestamp_alignment": "left",
+    "first_interval_local": "2024-01-01T00:15:00",
+    "end_exclusive_local": "2024-11-02T00:00:00",
+    "interval_minutes": 15
+  },
+  "signals": {
+    "ac_power": {
+      "path": "data/2107_meter_15m_data_2024.csv",
+      "sha256": "bdef5026a5715f5a2b114580dd767a02bf35c4986bbffe496c4b89e85789eb98",
+      "column": "meter_revenue_grade_ac_output_meter_149578",
+      "unit": "kW",
+      "cadence_minutes": 15
+    },
+    "irradiance": {
+      "path": "data/2107_irradiance_data_2024.csv",
+      "sha256": "fd5acea27608b348b98d0e57d6e8a16f75031cfd6813f7a23caf15211caaec29",
+      "column": "poa_irradiance_o_149574",
+      "unit": "W/m2",
+      "cadence_minutes": 5
+    },
+    "temperature": {
+      "path": "data/2107_environment_data_2024.csv",
+      "sha256": "6e66f9a75ad879d7f0444ba108b352920a7e6458c6a6b9dcb74e6828c47977bd",
+      "column": "ambient_temperature_o_149575",
+      "unit": "degF",
+      "cadence_minutes": 15
+    }
+  }
+}

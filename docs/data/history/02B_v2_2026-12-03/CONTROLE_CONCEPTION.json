@@ -1,0 +1,24 @@
+{
+  "stage": "02B_v2",
+  "status": "DOCUMENTS_AND_LIVE_SCHEMA_VERIFIED",
+  "checked_at_utc": "2026-12-03T12:58:37.971345+00:00",
+  "table_count": 18,
+  "column_count": 159,
+  "foreign_key_count": 29,
+  "sql_execution": "PASSED",
+  "integration_scenarios": 30,
+  "local_links_checked": 197,
+  "historical_v1_hashes_verified": 7,
+  "historical_report": "history/02B_v1_2026-12-03/CONTROLE_CONCEPTION.json",
+  "documents_sha256": {
+    "README.md": "78d804a493537e24fae2296b875f80775fe25698febebac8bf402868a21e58f4",
+    "SCHEMA_P0.md": "e7eaef349bb5158fb9a43f4635f2b2dfe35979a6a9e44b44073dbfbc58201ba0",
+    "DICTIONNAIRE_P0.md": "63bd28f26c814f02d9b2d233172cc232df0116ddca557b190b0f95d2dbd9f13c",
+    "PLAN_VALIDATION_P0.md": "35f01e3078a8fb823e55c62f93d08e10c883931c9894026b60717d5b02d54f94",
+    "BILAN_PHASE_02.md": "c619c00b02dfb9d6a2f4a35ce3cb994c5fa2ccfb08e366452120430d5b56f3f5"
+  },
+  "sql_evidence_sha256": {
+    "EXECUTION_BASE.json": "cdefe72d30c9040b671fb7d45b7ef4e133581edd2936261f2885523ada8e195e",
+    "VALIDATION_SQL.json": "fa743ce99a076ef1d36a07c26c0a7273838058faa4288a376da9d47f9f73bdde"
+  }
+}

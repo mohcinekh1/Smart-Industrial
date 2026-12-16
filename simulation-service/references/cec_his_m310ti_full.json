@@ -1,0 +1,36 @@
+{
+  "url": "https://raw.githubusercontent.com/NatLabRockies/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+  "sha256": "a28cf8956a839ed98bb941809b439e4907f5b4c237bd9299bc123fb502c29aff",
+  "matching_rows": [
+    {
+      "Name": "HYUNDAI ENERGY SOLUTIONS CO LTD HiS-M310TI",
+      "Manufacturer": "HYUNDAI ENERGY SOLUTIONS CO LTD",
+      "Technology": "Multi-c-Si",
+      "Bifacial": "0",
+      "STC": "310",
+      "PTC": "279.6",
+      "A_c": "1.9561",
+      "Length": "1.96",
+      "Width": "0.998",
+      "N_s": "60",
+      "I_sc_ref": "8.9",
+      "V_oc_ref": "45.3",
+      "I_mp_ref": "8.6",
+      "V_mp_ref": "36",
+      "alpha_sc": "0.004332275",
+      "beta_oc": "-0.141685065",
+      "T_NOCT": "46.49",
+      "a_ref": "1.846177856690381",
+      "I_L_ref": "8.900267176023869",
+      "I_o_ref": "1.9626912346308156e-10",
+      "R_s": "0.35153482419034776",
+      "R_sh_ref": "11710.145427838144",
+      "Adjust": "11.232995800056338",
+      "gamma_pmp": "-0.440233673",
+      "BIPV": "N",
+      "Version": "2026.7.3",
+      "Date": "6/23/2026",
+      "": ""
+    }
+  ]
+}

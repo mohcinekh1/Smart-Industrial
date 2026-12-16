@@ -1,0 +1,4 @@
+{
+  "reference": {"poa_w_m2": 800, "ambient_temperature_c": 25, "wind_speed_m_s": 1},
+  "scenario": {"poa_w_m2": 600, "ambient_temperature_c": 35, "wind_speed_m_s": 1}
+}

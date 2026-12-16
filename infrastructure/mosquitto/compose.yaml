@@ -1,0 +1,12 @@
+name: siip-mqtt-test
+services:
+  broker:
+    image: eclipse-mosquitto:2.0.22@sha256:81a6193ae693942a3231cd3ac52875b02b7e3a19da671b2fb4b55cc874c5b279
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - ./.local/config:/mosquitto/config
+      - mqtt_test_data:/mosquitto/data
+    restart: "no"
+volumes:
+  mqtt_test_data:

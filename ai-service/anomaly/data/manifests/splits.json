@@ -1,0 +1,28 @@
+{
+  "dataset_id": "pvdaq-2107-meter-2024-v1",
+  "dataset_sha256": "2c99af3353124d732dd1318b99b22cf9e6c3d1dc00154ae0f96b4856f1e89527",
+  "date_basis": "site_local_day",
+  "interval_minutes": 15,
+  "periods": {
+    "train": {
+      "start": "2024-01-01",
+      "end_exclusive": "2024-08-01"
+    },
+    "validation": {
+      "start": "2024-08-01",
+      "end_exclusive": "2024-10-01"
+    },
+    "test": {
+      "start": "2024-10-01",
+      "end_exclusive": "2024-11-02"
+    }
+  },
+  "training": {
+    "minimum_irradiance_w_m2": 100,
+    "persistence_intervals": 4,
+    "reference_quantile": 0.5,
+    "normal_proxy_tail_quantile": 0.025,
+    "validation_score_quantile": 0.99,
+    "random_seed": 2107
+  }
+}

@@ -1,5 +1,67 @@
 # Smart Industrial Intelligence Platform
 
+**Smart Industrial Intelligence Platform (SIIP)** est une application de supervision photovoltaïque qui centralise les mesures d’une installation solaire, analyse son fonctionnement avec trois modèles de Machine Learning et accompagne le suivi des alertes et des interventions de maintenance.
+
+La version actuelle est destinée à une utilisation sur ordinateur. Elle utilise des observations publiques historiques et des scénarios de démonstration pour permettre un fonctionnement local avec Docker.
+
+## Fonctionnalités
+
+- **Dashboard solaire** : consultation de la puissance AC, de l’énergie estimée, de l’irradiance et de la température, avec sélection des dates et contrôle de la disponibilité des mesures.
+- **Équipements et monitoring** : référentiel des équipements et capteurs, historique des observations et suivi de la dernière mesure disponible.
+- **Diagnostic IA** : exécution des trois modèles, présentation de leurs résultats, sauvegarde des analyses et consultation de leur historique.
+- **Alertes et maintenance** : création d’une alerte à partir d’un diagnostic signalé, examen, affectation d’une intervention, compte rendu et validation par le responsable.
+- **Simulation solaire** : comparaison de conditions météorologiques et atelier de neuf panneaux avec calcul des effets de l’ombrage et de la déconnexion d’un panneau.
+- **Visualisation 3D** : représentation illustrative des équipements et association des mesures disponibles au compteur et à la station météo.
+- **Gestion des accès** : authentification, comptes, rôles et affectations aux installations. Les actions accessibles dépendent des autorisations de l’utilisateur.
+
+## Modèles d’intelligence artificielle
+
+Les trois modèles répondent à des questions différentes : **la production présente-t-elle un écart inhabituel ?**, **les mesures correspondent-elles à un fonctionnement normal ou à un ombrage ?**, et **quelle puissance sera produite au prochain quart d’heure ?**
+
+| Modèle | Objectif | Algorithme utilisé | Source des données |
+|---|---|---|---|
+| **M1 — Détection de sous-performance** | Repérer des écarts inhabituels entre la puissance mesurée et une référence attendue. | Régression de référence par gradient boosting, puis **Isolation Forest** sur les écarts. | **PVDAQ 2107**, mesures au compteur AC du site. |
+| **M2 — Classification normal / ombrage** | Proposer une classe à partir des mesures électriques et météorologiques. | **Arbre de décision**, sélectionné après comparaison avec une règle simple et XGBoost. | **PV Réunion**, expériences annotées sur un onduleur distinct de PVDAQ. |
+| **M3 — Prévision de production** | Estimer la puissance AC moyenne du prochain intervalle de **15 minutes**. | **HistGradientBoostingRegressor**, comparé à la persistance, à une tendance linéaire et à Ridge. | **PVDAQ 2107**, historique du compteur AC. |
+
+### M1 — Détecter une sous-performance
+
+Le modèle utilise la puissance AC en kW, l’irradiance dans le plan des panneaux en W/m² et la température ambiante en °C, sur une grille de 15 minutes. Il estime d’abord une puissance de référence selon la météo et le calendrier, puis examine les écarts sur quatre intervalles consécutifs avec Isolation Forest.
+
+Le résultat présente la puissance observée, la puissance attendue, les écarts, le score d’anomalie et la comparaison avec une règle simple. Un signalement correspond à une **sous-performance à examiner** ; sa cause doit être vérifiée par une personne.
+
+### M2 — Distinguer un fonctionnement normal d’un ombrage
+
+Le modèle analyse des fenêtres d’une minute contenant notamment la puissance, les tensions et courants AC/DC, l’irradiance et la température ambiante. Il retourne **normal**, **ombrage** ou **indéterminé** lorsque les données ne permettent pas de conclure.
+
+Cette classification est présentée comme une expérience PV Réunion séparée. Son utilisation sur le site PVDAQ nécessiterait des données adaptées et une validation du transfert. Le candidat conservé n’atteint pas le gain minimal prévu par son protocole face à la règle simple.
+
+### M3 — Prévoir le prochain quart d’heure
+
+Le modèle exploite quatre intervalles de mesures déjà terminés, leurs variations et des variables temporelles pour prévoir la puissance AC du prochain intervalle. Les entrées utilisent uniquement des observations disponibles au moment de l’émission de la prévision.
+
+Le résultat affiche la puissance prévue, une prévision de référence par persistance et une bande empirique issue des erreurs de validation. Cette bande décrit l’expérience historique et sa couverture future n’est pas garantie.
+
+### Exécution et conditions d’utilisation
+
+Les modèles sauvegardés sont inclus dans `ai-service/`. Le backend appelle FastAPI pour effectuer les inférences ; les consultations ne déclenchent aucun entraînement. Les versions, les empreintes des fichiers et la qualité des entrées sont contrôlées avant l’utilisation des résultats. Une analyse peut être refusée lorsque les mesures sont manquantes, incohérentes ou hors du domaine étudié.
+
+Les protocoles utilisent des partitions temporelles et des baselines pour comparer les méthodes. Les résultats restent expérimentaux : les observations historiques, les exemples de maintenance et les simulations pédagogiques ne constituent pas une validation sur une centrale en exploitation. Un rejeu de données ou un rafraîchissement de l’interface ne représente pas une acquisition physique en direct.
+
+Sources publiques : [PVDAQ / OEDI](https://data.openei.org/submissions/4568), DOI `10.25984/1846021`, et [PV Réunion](https://zenodo.org/records/7828879), DOI `10.5281/zenodo.7828879`, sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les manifestes de données et les fichiers associés aux modèles conservent leur provenance.
+
+## Technologies et organisation
+
+| Composant | Technologies | Dossier |
+|---|---|---|
+| Interface web | React, TypeScript, graphiques, Three.js et React Three Fiber | [`frontend/`](frontend/) |
+| API et logique métier | Java 21, Spring Boot, sessions et contrôle des accès | [`backend/`](backend/) |
+| Service IA | Python, FastAPI, Scikit-learn et XGBoost | [`ai-service/`](ai-service/) |
+| Simulation physique | Python, pvlib et SciPy | [`simulation-service/`](simulation-service/) |
+| Déploiement et données | Docker Compose, Nginx, PostgreSQL, TimescaleDB et migrations SQL | [`infrastructure/`](infrastructure/) |
+
+Le navigateur communique avec le backend sur `/api`. Spring Boot accède à la base, sollicite le service IA et lance le worker de simulation selon la fonctionnalité demandée. Docker Compose organise le démarrage des services et conserve les données dans un volume persistant.
+
 ## Installation
 
 ### Prérequis

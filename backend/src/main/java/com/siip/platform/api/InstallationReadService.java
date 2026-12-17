@@ -49,7 +49,7 @@ public class InstallationReadService {
         var rows=jdbc.query("""
             SELECT i.id,i.domain_id,i.code,i.name,i.time_zone FROM siip.installation i
             JOIN siip.industrial_domain d ON d.id=i.domain_id
-            WHERE i.active AND d.active AND EXISTS (
+            WHERE i.active AND d.active AND d.code='SOLAR_PV' AND EXISTS (
               SELECT 1 FROM siip.installation_access a JOIN siip.app_role r ON r.id=a.role_id
               JOIN siip.app_user u ON u.id=a.user_id
               WHERE a.installation_id=i.id AND u.id=? AND u.status='ACTIVE'

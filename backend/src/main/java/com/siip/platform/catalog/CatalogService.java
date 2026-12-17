@@ -32,11 +32,13 @@ public class CatalogService {
                              String dimension, String canonicalUnit, String aggregation, Integer expectedIntervalSeconds, boolean active) {}
 
     public List<DomainView> domains() {
-        return domains.findAll().stream().map(d -> new DomainView(d.getId(), d.getCode(), d.getName(), d.isActive())).toList();
+        return domains.findAll().stream().filter(CatalogService::supportedDomain)
+            .map(d -> new DomainView(d.getId(), d.getCode(), d.getName(), d.isActive())).toList();
     }
 
     public InstallationView installation(UUID id) {
         var item = installations.findById(Objects.requireNonNull(id, "installationId"))
+            .filter(i -> domains.findById(i.getDomainId()).filter(CatalogService::supportedDomain).isPresent())
             .orElseThrow(() -> new IllegalArgumentException("Installation inconnue"));
         return new InstallationView(item.getId(), item.getDomainId(), item.getCode(), item.getName(), item.getTimeZone(), item.isActive());
     }
@@ -83,5 +85,9 @@ public class CatalogService {
 
     private static void checkPage(int page, int size) {
         if (page < 0 || page > 10000 || size < 1 || size > 100) throw new IllegalArgumentException("Pagination invalide");
+    }
+
+    private static boolean supportedDomain(IndustrialDomain domain) {
+        return domain.isActive() && "SOLAR_PV".equals(domain.getCode());
     }
 }

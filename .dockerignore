@@ -1,5 +1,14 @@
 .git
 .project
+# Only the active photovoltaic models enter the image.
+ai-service/*
+!ai-service/*.py
+!ai-service/*.txt
+!ai-service/openapi.json
+!ai-service/anomaly
+!ai-service/classification
+!ai-service/forecast
+!ai-service/tests
 **/node_modules
 **/.venv
 **/.local
@@ -19,8 +28,6 @@ rules
 docs
 **/*.zip
 **/*.docx
-ai-service/wind
-ai-service/rul
 ai-service/classification/data/raw
 ai-service/anomaly/reports
 ai-service/classification/reports

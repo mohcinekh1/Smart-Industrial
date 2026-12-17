@@ -4,6 +4,8 @@
 
 La version actuelle est destinée à une utilisation sur ordinateur. Elle utilise des observations publiques historiques et des scénarios de démonstration pour permettre un fonctionnement local avec Docker.
 
+Le périmètre applicatif est exclusivement photovoltaïque : les catalogues consultables et les accès aux installations sont limités au domaine solaire. Les migrations appliquées et les données des bases existantes sont conservées lors des mises à jour.
+
 ## Fonctionnalités
 
 - **Dashboard solaire** : consultation de la puissance AC, de l’énergie estimée, de l’irradiance et de la température, avec sélection des dates et contrôle de la disponibilité des mesures.

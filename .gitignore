@@ -13,6 +13,17 @@
 !/simulation-service/
 !/infrastructure/
 
+# Service IA : uniquement les trois modèles solaires et leur code commun
+/ai-service/*
+!/ai-service/.gitignore
+!/ai-service/*.py
+!/ai-service/*.txt
+!/ai-service/openapi.json
+!/ai-service/anomaly/
+!/ai-service/classification/
+!/ai-service/forecast/
+!/ai-service/tests/
+
 # Infrastructure necessaire au demarrage Docker
 /infrastructure/*
 !/infrastructure/docker/

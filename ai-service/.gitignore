@@ -4,9 +4,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-# Les données publiques bornées, manifestes et poids nécessaires au jury
+# Les données publiques bornées, manifestes et poids nécessaires à l'application
 # sont versionnés. Les gros téléchargements de recherche restent externes.
 /classification/data/raw/
 /classification/.wheels/
-/rul/data/raw/
-/wind/anomaly/data/raw/

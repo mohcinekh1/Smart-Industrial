@@ -74,7 +74,7 @@ class MeasurementIntegrationTest {
     }
 
     @Test void catalogRespectsInstallationAndReturnsTheRealDomain() {
-        assertThat(catalog.domains()).extracting(CatalogService.DomainView::code).contains("SOLAR_PV","WIND");
+        assertThat(catalog.domains()).extracting(CatalogService.DomainView::code).containsExactly("SOLAR_PV");
         assertThat(catalog.installation(site).code()).startsWith("site-");
         assertThat(catalog.equipment(site,0,10)).extracting(CatalogService.EquipmentView::code).containsExactly("meter");
         assertThat(catalog.equipment(otherSite,0,10)).isEmpty();

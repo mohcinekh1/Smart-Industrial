@@ -1,9 +1,11 @@
 {
   "openapi": "3.1.0",
+
   "info": {
     "title": "SIIP — inférence photovoltaïque interne",
     "version": "0.2.0"
   },
+
   "paths": {
     "/health": {
       "get": {
@@ -238,6 +240,7 @@
       }
     }
   },
+
   "components": {
     "schemas": {
       "AbstainedResult": {

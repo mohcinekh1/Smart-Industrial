@@ -1,8 +1,11 @@
 import { lazy, Suspense, useState } from 'react'
 import { CircleHelp, Database, Info, LoaderCircle, RotateCcw, Sun } from 'lucide-react'
+
 import { Badge } from '../../components/ui/Badge'
 import { solarComponents, type SolarComponentId } from './solar-components'
+
 import './simulation.css'
+
 import { SolarCalculator } from './SolarCalculator'
 import { PanelWorkshop } from './PanelWorkshop'
 import type { PanelEffects } from '../../services/panel-simulation'

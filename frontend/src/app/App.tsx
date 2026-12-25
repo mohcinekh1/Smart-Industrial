@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Building2, ChevronRight, Home, LogOut } from 'lucide-react'
 import { Link, Navigate, Route, Routes, useLocation } from 'react-router'
+
 import { ConnectedDashboard } from '../features/dashboard/ConnectedDashboard'
 import { SupervisionReportPage } from '../features/reports/SupervisionReportPage'
 import { ConnectedEquipment } from '../features/equipment/ConnectedEquipment'
@@ -15,9 +16,11 @@ import { WorkspaceNotice } from './WorkspaceNotice'
 import { useSession } from './SessionContext'
 import { useInstallation } from './InstallationContext'
 import { logout, SessionError } from '../services/session'
+
 import './shell.css'
 
 function NotFound() { return <main id="main-content" className="route-unavailable"><h1>Page introuvable</h1><p>Cette adresse ne correspond à aucune page de votre espace.</p><Link className="button button-primary" to="/dashboard/connected">Revenir au Dashboard</Link></main> }
+
 export function App() {
   const location = useLocation(), session = useSession(), { installation, checking } = useInstallation()
   const [busy, setBusy] = useState(false), [error, setError] = useState('')

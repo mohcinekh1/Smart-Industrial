@@ -1,6 +1,7 @@
 package com.siip.platform.security;
 
 import java.util.Map;
+
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -18,6 +19,7 @@ import org.springframework.http.HttpMethod;
 
 @Configuration
 public class SecurityConfiguration {
+
     @Bean PasswordEncoder passwordEncoder() {
         return new DelegatingPasswordEncoder("bcrypt",Map.of("bcrypt",new BCryptPasswordEncoder(12)));
     }

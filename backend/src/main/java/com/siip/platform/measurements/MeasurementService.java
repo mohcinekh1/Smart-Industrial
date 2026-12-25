@@ -5,6 +5,7 @@ import java.time.Instant;
 import java.util.List;
 import java.util.Objects;
 import java.util.UUID;
+
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -20,6 +21,7 @@ public class MeasurementService {
     public record MeasurementView(Instant observedAt, Instant intervalEnd, String valueKind, Double valueNumeric,
         String valueEnum, Boolean valueBoolean, String qualityStatus, String qualityReason, String sourceUnit,
         String canonicalUnit, String aggregation, String sourceKind, String generationMethod, int sourceVersion) {}
+
     public record MeasurementPage(List<MeasurementView> items, Instant nextAfter) {}
 
     public MeasurementPage read(UUID installation, UUID source, UUID sensor, Instant from, Instant to,

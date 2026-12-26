@@ -1,4 +1,5 @@
 name: CI
+run-name: CI — Vérification du projet
 
 on:
   pull_request:

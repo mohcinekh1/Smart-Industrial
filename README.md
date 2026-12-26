@@ -152,3 +152,40 @@ docker compose logs initialize backend ai --tail=80
 Le service `initialize` doit terminer avec le code `0`. Les autres services doivent être démarrés et signalés `healthy`.
 
 Si le port `5174` est occupé, définir `SIIP_HTTP_PORT=5175` dans `.env`, relancer `docker compose up -d --wait`, puis ouvrir [http://127.0.0.1:5175/](http://127.0.0.1:5175/).
+
+## CI/CD avec GitHub Actions
+
+Les workflows sont définis dans [`.github/workflows/ci.yml`](.github/workflows/ci.yml) et [`.github/workflows/cd.yml`](.github/workflows/cd.yml).
+
+### CI — Vérification des modifications
+
+La CI démarre pour chaque Pull Request vers `main`, chaque push sur `main` et les lancements manuels depuis l’onglet **Actions**. Un nouveau commit dans une Pull Request relance les vérifications.
+
+| Contrôle | Vérifications exécutées |
+|---|---|
+| Frontend | Installation avec `npm ci`, compilation TypeScript/React et trois tests de session/CSRF. |
+| Backend | Compilation Java 21, trois tests `CatalogSolarScopeTest` et création du JAR. |
+| Docker et IA | Validation Compose avec `.env.example`, construction de l’image IA et une inférence par modèle sauvegardé sur les exemples historiques fournis. |
+
+La CI ne lance pas les suites complètes, ne réentraîne aucun modèle et n’utilise pas la base ni le fichier `.env` du poste de développement. Les tests vérifient le fonctionnement logiciel ; ils ne constituent pas une qualification industrielle des modèles.
+
+Pour essayer la CI, publier une branche contenant les workflows, puis ouvrir une Pull Request vers `main`. Les trois contrôles apparaissent dans la Pull Request, avec leurs détails dans **Checks** et **Actions**. Un contrôle rouge indique une étape en échec ; un contrôle vert indique une étape réussie. Le blocage de la fusion en cas d’échec nécessite une règle de protection de `main` exigeant ces contrôles.
+
+### CD — Publication des images
+
+Après une CI réussie pour un push sur `main`, la CD récupère exactement le commit vérifié et publie quatre images dans GitHub Container Registry. Elle ne publie aucune image depuis une Pull Request.
+
+Pour ce dépôt, les noms sont :
+
+```text
+ghcr.io/mohcinekh1/smart-industrial-frontend:sha-<commit-complet>
+ghcr.io/mohcinekh1/smart-industrial-backend:sha-<commit-complet>
+ghcr.io/mohcinekh1/smart-industrial-ai:sha-<commit-complet>
+ghcr.io/mohcinekh1/smart-industrial-initialize:sha-<commit-complet>
+```
+
+La connexion à GHCR utilise le jeton automatique `GITHUB_TOKEN` avec la permission `packages: write`. Aucun identifiant Docker Hub n’est nécessaire. Les journaux et les empreintes des images apparaissent dans le workflow **CD** ; les paquets sont consultables dans **Packages**. Leur visibilité et les droits de lecture se règlent dans les paramètres de chaque paquet.
+
+Le workflow CD doit être présent sur la branche par défaut pour être déclenché par la fin de la CI. Après la fusion initiale des workflows dans `main`, la CI du commit fusionné déclenche la première publication si tous ses contrôles réussissent.
+
+Cette étape assure la livraison des images. Le déploiement automatique sur une machine sera ajouté après le choix de l’environnement cible. Le démarrage local par `compose.yaml` conserve son fonctionnement actuel et construit les images depuis les sources.

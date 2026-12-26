@@ -1,0 +1,106 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  frontend:
+    name: Frontend
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Recuperer les sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Installer Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '26.7.0'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Installer les dependances verrouillees
+        run: npm ci
+      - name: Compiler TypeScript et React
+        run: npm run build
+      - name: Tester la session et le controle CSRF
+        run: node --test tests/session.test.ts
+
+  backend:
+    name: Backend
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Recuperer les sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Installer Java 21
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: backend/pom.xml
+      - name: Compiler et executer les trois tests du perimetre solaire
+        run: mvn --batch-mode --no-transfer-progress -Dtest=CatalogSolarScopeTest package
+
+  docker-ai:
+    name: Docker et IA
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Recuperer les sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verifier Docker Compose avec la configuration exemple
+        run: docker compose --env-file .env.example config --quiet
+      - name: Construire le service IA
+        run: docker build --file infrastructure/docker/Dockerfile.ai --tag siip-ai:ci .
+      - name: Charger les trois modeles et verifier une inference par modele
+        run: |
+          docker run --rm -i --network none siip-ai:ci python - <<'PY'
+          import json
+          import math
+          from app import ARTIFACT_DIR, load_model, predict_window, SolarLaboratory, predict_forecast
+
+          payload = json.loads((ARTIFACT_DIR / 'example_window.json').read_text(encoding='utf-8'))
+          bundle, _ = load_model(ARTIFACT_DIR)
+          laboratory = SolarLaboratory()
+
+          anomaly = predict_window(payload, bundle)
+          assert anomaly['status'] == 'SCORED'
+          assert math.isfinite(anomaly['expected_power_kw'])
+
+          case = next(row for row in laboratory.rows if row['status'] == 'eligible' and row['label'] == '1')
+          classification = laboratory.classify(case['minute'])
+          assert classification['prediction']['classe'] in ('normal', 'ombrage')
+
+          forecast = predict_forecast(payload, laboratory.forecast)
+          assert forecast['status'] == 'FORECASTED'
+          assert math.isfinite(forecast['forecast_kw']) and forecast['forecast_kw'] >= 0
+
+          print('M1: SCORED | M2:', classification['prediction']['classe'], '| M3: FORECASTED')
+          PY

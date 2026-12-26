@@ -1,4 +1,5 @@
 .git
+.github
 .project
 # Only the active photovoltaic models enter the image.
 ai-service/*

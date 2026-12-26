@@ -7,6 +7,12 @@
 !/README.md
 !/Lancer_SIIP.cmd
 !/compose.yaml
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/ci.yml
+!/.github/workflows/cd.yml
 !/frontend/
 !/backend/
 !/ai-service/

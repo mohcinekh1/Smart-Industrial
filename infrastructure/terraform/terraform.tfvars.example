@@ -1,0 +1,11 @@
+# Copier dans terraform.tfvars uniquement pour modifier les valeurs par defaut.
+stack_name              = "siip-terraform"
+http_port               = 5180
+startup_timeout_seconds = 300
+
+# null : desktop-linux sous Windows, default sous Linux/macOS.
+# Adapter a un autre contexte present dans `docker context ls` si necessaire.
+docker_context = null
+
+# Comptes fictifs de la nouvelle base ; les comptes Compose restent independants.
+demo_password = "SiipDemo2026!"

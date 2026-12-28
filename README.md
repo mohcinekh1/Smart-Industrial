@@ -166,10 +166,11 @@ La CI démarre pour chaque Pull Request vers `main`, chaque push sur `main` et l
 | Frontend | Installation avec `npm ci`, compilation TypeScript/React et trois tests de session/CSRF. |
 | Backend | Compilation Java 21, trois tests `CatalogSolarScopeTest` et création du JAR. |
 | Docker et IA | Validation Compose avec `.env.example`, construction de l’image IA et une inférence par modèle sauvegardé sur les exemples historiques fournis. |
+| Terraform | Vérification du format, installation des fournisseurs verrouillés et validation des fichiers, sans créer d’infrastructure. |
 
 La CI ne lance pas les suites complètes, ne réentraîne aucun modèle et n’utilise pas la base ni le fichier `.env` du poste de développement. Les tests vérifient le fonctionnement logiciel ; ils ne constituent pas une qualification industrielle des modèles.
 
-Pour essayer la CI, publier une branche contenant les workflows, puis ouvrir une Pull Request vers `main`. Les trois contrôles apparaissent dans la Pull Request, avec leurs détails dans **Checks** et **Actions**. Un contrôle rouge indique une étape en échec ; un contrôle vert indique une étape réussie. Le blocage de la fusion en cas d’échec nécessite une règle de protection de `main` exigeant ces contrôles.
+Pour essayer la CI, publier une branche contenant les workflows, puis ouvrir une Pull Request vers `main`. Les quatre contrôles apparaissent dans la Pull Request, avec leurs détails dans **Checks** et **Actions**. Un contrôle rouge indique une étape en échec ; un contrôle vert indique une étape réussie. Le blocage de la fusion en cas d’échec nécessite une règle de protection de `main` exigeant ces contrôles.
 
 ### CD — Publication des images
 
@@ -188,4 +189,71 @@ La connexion à GHCR utilise le jeton automatique `GITHUB_TOKEN` avec la permiss
 
 Le workflow CD doit être présent sur la branche par défaut pour être déclenché par la fin de la CI. Après la fusion initiale des workflows dans `main`, la CI du commit fusionné déclenche la première publication si tous ses contrôles réussissent.
 
-Cette étape assure la livraison des images. Le déploiement automatique sur une machine sera ajouté après le choix de l’environnement cible. Le démarrage local par `compose.yaml` conserve son fonctionnement actuel et construit les images depuis les sources.
+Cette étape assure la livraison des images. L’environnement Terraform local décrit ci-dessous se démarre depuis le poste et utilise les images locales. Le démarrage par `compose.yaml` conserve son fonctionnement actuel et construit les images depuis les sources.
+
+## Environnement local avec Terraform
+
+Le dossier [`infrastructure/terraform/`](infrastructure/terraform/) décrit un second environnement Docker géré directement par Terraform. Il utilise les mêmes images applicatives, avec son propre réseau, ses cinq conteneurs et un volume PostgreSQL indépendant. Il est accessible sur **http://127.0.0.1:5180/** ; l’environnement Compose reste sur son port habituel.
+
+Terraform consulte `compose.yaml` pour les paramètres des services et les contrôles de disponibilité. Il ne lance pas Docker Compose pour gérer les conteneurs. Les images sont préparées avec les Dockerfiles existants, puis Terraform utilise leurs identifiants locaux. Les deux outils ne gèrent pas les mêmes conteneurs, réseaux ou volumes.
+
+Prérequis supplémentaires : Terraform **1.17.x**, Docker démarré en mode conteneurs Linux et le port `5180` disponible.
+
+### Fichiers Terraform
+
+| Fichier | Rôle |
+|---|---|
+| `versions.tf` | Versions des fournisseurs et emplacement de l’état local. |
+| `providers.tf` | Connexion au contexte Docker local. |
+| `main.tf` | Réseau, volume, secrets internes et cinq conteneurs. |
+| `variables.tf` | Nom de l’environnement, port, contexte et paramètres initiaux. |
+| `outputs.tf` | URL et noms des ressources créées. |
+| `terraform.tfvars.example` | Exemple facultatif pour personnaliser les paramètres. |
+| `.terraform.lock.hcl` | Versions et empreintes des fournisseurs vérifiées à l’initialisation. |
+
+### Préparer les images
+
+Depuis la racine du projet :
+
+```bash
+docker compose --env-file .env.example pull database
+docker compose --env-file .env.example build
+```
+
+Ces commandes préparent les images sans démarrer les services Compose. L’exemple public suffit pour cette préparation ; Terraform génère ses propres mots de passe internes PostgreSQL et IA.
+
+### Initialiser, vérifier et démarrer
+
+```bash
+terraform -chdir=infrastructure/terraform init
+terraform -chdir=infrastructure/terraform fmt -check
+terraform -chdir=infrastructure/terraform validate
+terraform -chdir=infrastructure/terraform plan
+terraform -chdir=infrastructure/terraform apply
+```
+
+Examiner le plan puis confirmer `apply`. Les services permanents attendent un état `healthy` ; le conteneur `initialize` doit terminer avec le code `0` avant le démarrage du backend.
+
+Afficher l’adresse et les noms des conteneurs :
+
+```bash
+terraform -chdir=infrastructure/terraform output
+```
+
+La nouvelle base reçoit les quatre comptes de démonstration présentés dans ce README. Leur mot de passe initial est `SiipDemo2026!`, personnalisable par `demo_password` avant la première initialisation. Modifier cette variable ensuite ne réinitialise pas les mots de passe enregistrés. Le cookie de session possède un nom spécifique pour permettre l’utilisation simultanée des deux environnements.
+
+### Configuration et conservation des données
+
+Les valeurs par défaut suffisent sous Windows avec le contexte Docker Desktop `desktop-linux`. Sous Linux/macOS, le contexte `default` est sélectionné. Pour un autre contexte, adapter `docker_context` dans un fichier local `terraform.tfvars` à partir de l’exemple et consulter `docker context ls`.
+
+L’état Terraform est conservé dans `infrastructure/terraform/.local/`. Il contient les informations de gestion et les secrets internes ; conserver ce dossier sur le poste. `.terraform/`, les états, plans et fichiers de valeurs privées sont exclus de Git et du contexte des images. Le fichier `.terraform.lock.hcl` reste versionné.
+
+Le volume de la base possède `prevent_destroy = true` : une commande `terraform destroy` est refusée tant que cette protection est présente. Pour un simple arrêt de l’environnement par défaut :
+
+```bash
+docker stop siip-terraform-frontend siip-terraform-backend siip-terraform-ai siip-terraform-database
+```
+
+Une nouvelle commande `terraform apply` redémarre les services sans réinitialiser la base. Si le nom de l’environnement est personnalisé, utiliser les noms affichés par `terraform output containers`.
+
+La CI vérifie uniquement le format, l’initialisation des fournisseurs et la validité des fichiers Terraform. Elle n’exécute pas `apply` et ne gère pas l’état du poste local.

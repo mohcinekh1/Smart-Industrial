@@ -35,10 +35,23 @@
 !/infrastructure/docker/
 !/infrastructure/bootstrap/
 !/infrastructure/database/
+!/infrastructure/terraform/
 !/infrastructure/start-docker.ps1
 !/infrastructure/backup-docker.ps1
 /infrastructure/database/*
 !/infrastructure/database/migrations/
+
+# Infrastructure as Code : sources et verrou de dependances uniquement
+/infrastructure/terraform/*
+!/infrastructure/terraform/*.tf
+!/infrastructure/terraform/.terraform.lock.hcl
+!/infrastructure/terraform/terraform.tfvars.example
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
 
 # Secrets, donnees privees et dependances locales
 .env

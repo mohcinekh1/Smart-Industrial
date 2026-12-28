@@ -1,6 +1,7 @@
 .git
 .github
 .project
+infrastructure/terraform
 # Only the active photovoltaic models enter the image.
 ai-service/*
 !ai-service/*.py

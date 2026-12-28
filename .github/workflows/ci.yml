@@ -20,6 +20,30 @@ defaults:
     shell: bash
 
 jobs:
+  terraform:
+    name: Terraform
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: infrastructure/terraform
+    steps:
+      - name: Recuperer les sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Installer Terraform
+        uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd # v3
+        with:
+          terraform_version: '1.17.3'
+          terraform_wrapper: false
+      - name: Verifier le format
+        run: terraform fmt -check
+      - name: Initialiser les fournisseurs sans backend
+        run: terraform init -backend=false -input=false -lockfile=readonly
+      - name: Valider la configuration
+        run: terraform validate -no-color
+
   frontend:
     name: Frontend
     runs-on: ubuntu-24.04
